@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pre-Calculus Graphing & Polynomial Analysis Study Guide</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- KaTeX for Math Rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        @media print {
+            body { background: white; padding: 0; }
+            .no-print { display: none !important; }
+            .print-break { page-break-before: always; }
+            .card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 min-h-screen flex flex-col justify-between py-8 px-4">
+
+    <!-- Top Action Bar (Hidden when printing) -->
+    <div class="max-w-5xl mx-auto w-full mb-6 flex justify-between items-center no-print">
+        <div>
+            <h1 class="text-xl font-bold text-slate-900">Pre-Calculus Study Guide</h1>
+            <p class="text-xs text-slate-500">Ready for binder printing or export to PDF</p>
+        </div>
+        <button onclick="window.print()" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition shadow-sm flex items-center gap-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path></svg>
+            Print / Save as PDF
+        </button>
+    </div>
+
+    <!-- Main Static Guide Document Container -->
+    <main class="max-w-5xl mx-auto bg-white rounded-2xl shadow-md border border-slate-200 p-8 md:p-12 w-full flex flex-col gap-10">
+        
+        <!-- Document Header -->
+        <header class="border-b border-slate-200 pb-6 text-center">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-indigo-900 tracking-tight mb-2">Pre-Calculus Graphing Cheat Sheet</h1>
+            <p class="text-slate-600 text-base">Rational Functions, Polynomials, Asymptotes & Sign Charts Master Reference</p>
+        </header>
+
+        <!-- Overview Section -->
+        <section class="space-y-4">
+            <h2 class="text-xl font-bold text-indigo-900 border-l-4 border-indigo-600 pl-3">Overview of the Process</h2>
+            <p class="text-sm text-slate-700 leading-relaxed">
+                To graph polynomial fractions (rational functions) cleanly, <strong>always factor first</strong>. Factoring immediately reveals holes, vertical asymptotes, and <em>x</em>-intercepts before you do any heavy lifting. <em>(Standard polynomials are just rational functions with a denominator of 1, so they follow the exact same process—just skip the asymptote and hole steps!)</em>
+            </p>
+
+            <!-- 7-Step Checklist Table -->
+            <div class="overflow-x-auto mt-4">
+                <table class="w-full text-left border-collapse border border-slate-200 rounded-lg text-sm">
+                    <thead>
+                        <tr class="bg-indigo-900 text-white">
+                            <th class="p-3 border border-indigo-900">Step</th>
+                            <th class="p-3 border border-indigo-900">What to Find</th>
+                            <th class="p-3 border border-indigo-900">How to Find It</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-200 text-slate-700">
+                        <tr>
+                            <td class="p-3 font-semibold">1. Factor & Simplify</td>
+                            <td class="p-3">Holes (Removables)</td>
+                            <td class="p-3">Factor top and bottom. If factor <code class="bg-slate-100 px-1 py-0.5 rounded font-mono text-xs">(x - c)</code> cancels, there is a hole at <code class="bg-slate-100 px-1 py-0.5 rounded font-mono text-xs">x = c</code>. Plug <span id="math-c"></span> into simplified form for <span id="math-y"></span>.</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-semibold">2. y-Intercept</td>
+                            <td class="p-3">Crosses <span id="math-yaxis"></span>-axis</td>
+                            <td class="p-3">Substitute <code class="bg-slate-100 px-1 py-0.5 rounded font-mono text-xs">x = 0</code> into the simplified function: <span id="math-yint-form"></span>.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">3. x-Intercepts</td>
+                            <td class="p-3">Crosses/touches <span id="math-xaxis"></span>-axis</td>
+                            <td class="p-3">Set remaining numerator <code class="bg-slate-100 px-1 py-0.5 rounded font-mono text-xs">= 0</code>. <em>(Odd power = crosses; even power = bounces).</em></td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-semibold">4. Vertical Asymptotes</td>
+                            <td class="p-3">Vertical boundary walls</td>
+                            <td class="p-3">Set remaining denominator <code class="bg-slate-100 px-1 py-0.5 rounded font-mono text-xs">= 0</code> and solve for <span id="math-xva"></span>.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">5. End Behavior</td>
+                            <td class="p-3">Horizontal (HA) or Slant (SA)</td>
+                            <td class="p-3">Compare degrees <span id="math-deg"></span>: <br>• Top &lt; Bottom <span id="math-ha0"></span><br>• Top = Bottom <span id="math-haratio"></span><br>• Top = Bottom + 1 <span id="math-salong"></span>.</td>
+                        </tr>
+                        <tr class="bg-slate-50">
+                            <td class="p-3 font-semibold">6. Sign Chart</td>
+                            <td class="p-3">Positive (+) / Negative (-) regions</td>
+                            <td class="p-3">Plot critical values on number line, test test-points in each interval to determine <span id="math-sign"></span>.</td>
+                        </tr>
+                        <tr>
+                            <td class="p-3 font-semibold">7. Sketch Graph</td>
+                            <td class="p-3">Final visual curve</td>
+                            <td class="p-3">Plot points, draw dashed asymptotes, open circles for holes, and smoothly connect.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Example 1 Section -->
+        <section class="card bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4 print-break">
+            <div class="border-b pb-3">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Example 1</span>
+                <h3 class="text-lg font-bold text-slate-900">Rational Function with Horizontal Asymptote</h3>
+                <div class="text-base font-mono text-indigo-800 mt-1" id="ex1-title"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                <div class="space-y-2 text-sm text-slate-700">
+                    <p><strong>1. Factor & Holes:</strong> <span id="ex1-factored"></span><br><span class="text-xs text-slate-500 pl-4">No common factors cancel &rarr; No holes.</span></p>
+                    <p><strong>2. y-Intercept:</strong> <span id="ex1-yint"></span><br><span class="text-xs text-slate-500 pl-4">Substitute <code class="bg-slate-100 px-1 rounded">x = 0</code>: <span id="ex1-yint-math"></span></span></p>
+                    <p><strong>3. x-Intercepts:</strong> <span id="ex1-xint"></span><br><span class="text-xs text-slate-500 pl-4">Set numerator <span id="ex1-xint-math"></span></span></p>
+                    <p><strong>4. Vertical Asymptotes:</strong> <span id="ex1-va"></span><br><span class="text-xs text-slate-500 pl-4">Set denominator <span id="ex1-va-math"></span></span></p>
+                    <p><strong>5. Horizontal Asymptote:</strong> <span id="ex1-ha"></span><br><span class="text-xs text-slate-500 pl-4">Degree top = Degree bottom. Ratio of leading coefficients <span id="ex1-ha-math"></span>.</span></p>
+                    <div class="bg-emerald-50 p-3 rounded-xl border border-emerald-100 text-xs mt-3 space-y-1 font-mono">
+                        <div><strong>Domain where <span id="ex1-ineq1-label"></span>:</strong> <span id="ex1-pos-strict"></span></div>
+                        <div><strong>Domain where <span id="ex1-ineq2-label"></span>:</strong> <span id="ex1-pos"></span></div>
+                        <div><strong>Domain where <span id="ex1-ineq3-label"></span>:</strong> <span id="ex1-neg-strict"></span></div>
+                        <div><strong>Domain where <span id="ex1-ineq4-label"></span>:</strong> <span id="ex1-neg"></span></div>
+                    </div>
+                </div>
+                <div class="w-full flex flex-col gap-3">
+                    <div class="w-full h-[250px] bg-slate-50 rounded-xl border border-slate-200 p-2 flex flex-col items-center justify-center">
+                        <canvas id="canvasEx1" class="w-full h-full"></canvas>
+                    </div>
+                    <!-- Sign Chart Number Line 1 -->
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+                        <div class="text-xs font-bold text-slate-600 mb-3">Sign Chart (Number Line)</div>
+                        <div class="relative flex items-center justify-between px-6 py-8 my-2">
+                            <!-- Horizontal Line -->
+                            <div class="absolute left-6 right-6 h-0.5 bg-slate-400 top-1/2 -translate-y-1/2"></div>
+                            
+                            <!-- Point -inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex1-inf1">-\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                            
+                            <!-- Interval 1 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point -2 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">-2</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 2 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point -1 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-red-500 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">-1</span>
+                                <span class="text-[9px] text-red-500 font-semibold">VA</span>
+                            </div>
+
+                            <!-- Interval 3 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point 2 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">2</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 4 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point 3 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-red-500 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">3</span>
+                                <span class="text-[9px] text-red-500 font-semibold">VA</span>
+                            </div>
+
+                            <!-- Interval 5 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point +inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex1-inf2">\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 2 Section -->
+        <section class="card bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4 print-break">
+            <div class="border-b pb-3">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Example 2</span>
+                <h3 class="text-lg font-bold text-slate-900">Rational Function with Hole &amp; Slant Asymptote</h3>
+                <div class="text-base font-mono text-indigo-800 mt-1" id="ex2-title"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                <div class="space-y-2 text-sm text-slate-700">
+                    <p><strong>1. Factor & Holes:</strong> <span id="ex2-factored"></span><br><span class="text-xs text-slate-500 pl-4">Factor numerator by grouping: <span id="ex2-group-math"></span>.<br>Factor cancels out &rarr; <span id="ex2-holes"></span>.</span></p>
+                    <p><strong>2. y-Intercept:</strong> <span id="ex2-yint"></span><br><span class="text-xs text-slate-500 pl-4">Substitute <code class="bg-slate-100 px-1 rounded">x = 0</code> into simplified form: <span id="ex2-yint-math"></span></span></p>
+                    <p><strong>3. x-Intercepts:</strong> <span id="ex2-xint"></span><br><span class="text-xs text-slate-500 pl-4">Set simplified numerator <span id="ex2-xint-math"></span></span></p>
+                    <p><strong>4. Vertical Asymptotes:</strong> <span id="ex2-va"></span><br><span class="text-xs text-slate-500 pl-4">Set simplified denominator <span id="ex2-va-math"></span></span></p>
+                    <p><strong>5. Slant Asymptote:</strong> <span id="ex2-sa"></span><br><span class="text-xs text-slate-500 pl-4">Degree top = Degree bottom + 1. Polynomial long division: <span id="ex2-sa-math"></span>.</span></p>
+                    <div class="bg-emerald-50 p-3 rounded-xl border border-emerald-100 text-xs mt-3 space-y-1 font-mono">
+                        <div><strong>Domain where <span id="ex2-ineq1-label"></span>:</strong> <span id="ex2-pos-strict"></span></div>
+                        <div><strong>Domain where <span id="ex2-ineq2-label"></span>:</strong> <span id="ex2-pos"></span></div>
+                        <div><strong>Domain where <span id="ex2-ineq3-label"></span>:</strong> <span id="ex2-neg-strict"></span></div>
+                        <div><strong>Domain where <span id="ex2-ineq4-label"></span>:</strong> <span id="ex2-neg"></span></div>
+                    </div>
+                </div>
+                <div class="w-full flex flex-col gap-3">
+                    <div class="w-full h-[250px] bg-slate-50 rounded-xl border border-slate-200 p-2 flex flex-col items-center justify-center">
+                        <canvas id="canvasEx2" class="w-full h-full"></canvas>
+                    </div>
+                    <!-- Sign Chart Number Line 2 -->
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+                        <div class="text-xs font-bold text-slate-600 mb-3">Sign Chart (Number Line)</div>
+                        <div class="relative flex items-center justify-between px-6 py-8 my-2">
+                            <!-- Horizontal Line -->
+                            <div class="absolute left-6 right-6 h-0.5 bg-slate-400 top-1/2 -translate-y-1/2"></div>
+                            
+                            <!-- Point -inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex2-inf1">-\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                            
+                            <!-- Interval 1 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point -2 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-red-500 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">-2</span>
+                                <span class="text-[9px] text-red-500 font-semibold">VA</span>
+                            </div>
+
+                            <!-- Interval 2 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point -1 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">-1</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 3 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point 1 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">1</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 4 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point 3 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-amber-500 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">3</span>
+                                <span class="text-[9px] text-amber-600 font-semibold">Hole</span>
+                            </div>
+
+                            <!-- Interval 5 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point +inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex2-inf2">\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Example 3 Section -->
+        <section class="card bg-white border border-slate-200 rounded-2xl p-6 shadow-xs space-y-4 print-break">
+            <div class="border-b pb-3">
+                <span class="text-xs font-bold text-indigo-600 uppercase tracking-wider">Example 3</span>
+                <h3 class="text-lg font-bold text-slate-900">Standard Polynomial with Multiplicity (Bounce Root)</h3>
+                <div class="text-base font-mono text-indigo-800 mt-1" id="ex3-title"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                <div class="space-y-2 text-sm text-slate-700">
+                    <p><strong>1. Factor & Holes:</strong> <span id="ex3-factored"></span><br><span class="text-xs text-slate-500 pl-4">No denominator &rarr; No holes, no asymptotes.</span></p>
+                    <p><strong>2. y-Intercept:</strong> <span id="ex3-yint"></span><br><span class="text-xs text-slate-500 pl-4">Evaluate <span id="ex3-yint-math"></span></span></p>
+                    <p><strong>3. x-Intercepts:</strong> <span id="ex3-xint"></span><br><span class="text-xs text-slate-500 pl-4">Roots at <code class="bg-slate-100 px-1 rounded">x = -2</code> (mult. 1, crosses), <code class="bg-slate-100 px-1 rounded">x = 1</code> (mult. 2, bounces), <code class="bg-slate-100 px-1 rounded">x = 3</code> (mult. 1, crosses).</span></p>
+                    <p><strong>4. End Behavior:</strong> <span id="ex3-eb"></span><br><span class="text-xs text-slate-500 pl-4">Leading term <span id="ex3-eb-math"></span> (Even degree, negative coefficient).</span></p>
+                    <div class="bg-emerald-50 p-3 rounded-xl border border-emerald-100 text-xs mt-3 space-y-1 font-mono">
+                        <div><strong>Domain where <span id="ex3-ineq1-label"></span>:</strong> <span id="ex3-pos-strict"></span></div>
+                        <div><strong>Domain where <span id="ex3-ineq2-label"></span>:</strong> <span id="ex3-pos"></span></div>
+                        <div><strong>Domain where <span id="ex3-ineq3-label"></span>:</strong> <span id="ex3-neg-strict"></span></div>
+                        <div><strong>Domain where <span id="ex3-ineq4-label"></span>:</strong> <span id="ex3-neg"></span></div>
+                    </div>
+                </div>
+                <div class="w-full flex flex-col gap-3">
+                    <div class="w-full h-[250px] bg-slate-50 rounded-xl border border-slate-200 p-2 flex flex-col items-center justify-center">
+                        <canvas id="canvasEx3" class="w-full h-full"></canvas>
+                    </div>
+                    <!-- Sign Chart Number Line 3 -->
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center">
+                        <div class="text-xs font-bold text-slate-600 mb-3">Sign Chart (Number Line)</div>
+                        <div class="relative flex items-center justify-between px-6 py-8 my-2">
+                            <!-- Horizontal Line -->
+                            <div class="absolute left-6 right-6 h-0.5 bg-slate-400 top-1/2 -translate-y-1/2"></div>
+                            
+                            <!-- Point -inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex3-inf1">-\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                            
+                            <!-- Interval 1 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point -2 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">-2</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 2 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point 1 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">1</span>
+                                <span class="text-[9px] text-slate-500">bounce</span>
+                            </div>
+
+                            <!-- Interval 3 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">+</span>
+                            </div>
+
+                            <!-- Point 3 -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <div class="w-1 h-3 bg-slate-600 mb-1"></div>
+                                <span class="text-[11px] font-mono text-slate-800 font-bold">3</span>
+                                <span class="text-[9px] text-slate-500">x-int</span>
+                            </div>
+
+                            <!-- Interval 4 sign -->
+                            <div class="relative z-10 flex flex-col items-center -mt-12">
+                                <span class="text-xs font-bold text-indigo-600 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shadow-2xs">-</span>
+                            </div>
+
+                            <!-- Point +inf -->
+                            <div class="relative z-10 flex flex-col items-center">
+                                <span class="text-[11px] font-mono text-slate-700 mb-1" id="ex3-inf2">\infty</span>
+                                <div class="w-1 h-3 bg-slate-300"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="max-w-5xl mx-auto w-full mt-8 text-center text-xs text-slate-500 no-print">
+        <p>Pre-Calculus Rational Functions & Polynomials Study Guide • Designed for Student Success</p>
+    </footer>
+
+    <!-- Application Script -->
+    <script>
+        function renderMath(expr, elId) {
+            const el = document.getElementById(elId);
+            if(el) {
+                try {
+                    katex.render(expr, el, { throwOnError: false });
+                } catch(e) {
+                    el.textContent = expr;
+                }
+            }
+        }
+
+        const presets = {
+            ex1: {
+                name: "f(x) = \\frac{x^2 - 4}{x^2 - 2x - 3}",
+                eval: function(x) {
+                    const denom = (x**2) - 2*x - 3;
+                    if (Math.abs(denom) < 0.001) return null;
+                    return ((x**2) - 4) / denom;
+                },
+                factored: "f(x) = \\frac{(x - 2)(x + 2)}{(x - 3)(x + 1)}",
+                yInt: "(0, \\frac{4}{3})",
+                yIntMath: "f(0) = \\frac{0^2 - 4}{0^2 - 0 - 3} = \\frac{-4}{-3} = \\frac{4}{3}",
+                xInt: "(-2, 0) \\text{ and } (2, 0)",
+                xIntMath: "x^2 - 4 = 0 \\Rightarrow (x-2)(x+2) = 0",
+                va: "x = -1 \\text{ and } x = 3",
+                vaMath: "x^2 - 2x - 3 = 0 \\Rightarrow (x-3)(x+1) = 0",
+                ha: "y = 1",
+                haMath: "\\frac{1}{1} = 1",
+                inequalityPosStrict: "(-\\infty, -2) \\cup (-1, 2) \\cup (3, \\infty)",
+                inequalityPos: "(-\\infty, -2] \\cup (-1, 2] \\cup (3, \\infty)",
+                inequalityNegStrict: "(-2, -1) \\cup (2, 3)",
+                inequalityNeg: "[-2, -1) \\cup [2, 3)",
+                ineq1Label: "f(x) > 0",
+                ineq2Label: "f(x) \\ge 0",
+                ineq3Label: "f(x) < 0",
+                ineq4Label: "f(x) \\le 0",
+                points: [{x: -2, y: 0}, {x: 2, y: 0}, {x: 0, y: 4/3}],
+                holesList: [],
+                asymptotesList: [
+                    { type: 'vertical', value: -1 },
+                    { type: 'vertical', value: 3 },
+                    { type: 'horizontal', value: 1 }
+                ],
+                domainXMin: -15, domainXMax: 15
+            },
+            ex2: {
+                name: "g(x) = \\frac{x^3 - 3x^2 - x + 3}{x^2 - x - 6}",
+                eval: function(x) {
+                    if (Math.abs(x - 3) < 0.05) return null;
+                    const denom = (x**2) - x - 6;
+                    if (Math.abs(denom) < 0.001) return null;
+                    return ((x**3) - 3*(x**2) - x + 3) / denom;
+                },
+                factored: "g(x) = \\frac{(x - 1)(x + 1)(x - 3)}{(x + 2)(x - 3)} = \\frac{x^2 - 1}{x + 2}",
+                groupMath: "x^2(x-3) - 1(x-3) = (x^2-1)(x-3)",
+                holes: "\\text{Hole at } (3, 1.6)",
+                yInt: "(0, -0.5)",
+                yIntMath: "g(0) = \\frac{0^2 - 1}{0 + 2} = -\\frac{1}{2}",
+                xInt: "(-1, 0) \\text{ and } (1, 0)",
+                xIntMath: "x^2 - 1 = 0",
+                va: "x = -2",
+                vaMath: "x + 2 = 0",
+                sa: "y = x - 2",
+                saMath: "(x^2 - 1) \\div (x + 2) = x - 2",
+                inequalityPosStrict: "(-2, -1) \\cup (1, 3) \\cup (3, \\infty)",
+                inequalityPos: "(-2, -1] \\cup [1, 3) \\cup (3, \\infty)",
+                inequalityNegStrict: "(-\\infty, -2) \\cup (-1, 1)",
+                inequalityNeg: "(-\\infty, -2) \\cup [-1, 1]",
+                ineq1Label: "g(x) > 0",
+                ineq2Label: "g(x) \\ge 0",
+                ineq3Label: "g(x) < 0",
+                ineq4Label: "g(x) \\le 0",
+                points: [{x: -1, y: 0}, {x: 1, y: 0}, {x: 0, y: -0.5}],
+                holesList: [{x: 3, y: 1.6}],
+                asymptotesList: [
+                    { type: 'vertical', value: -2 },
+                    { type: 'slant', m: 1, b: -2 }
+                ],
+                domainXMin: -15, domainXMax: 15
+            },
+            ex3: {
+                name: "P(x) = -x^4 + 3x^3 + 3x^2 - 11x + 6",
+                eval: function(x) {
+                    return -(x**4) + 3*(x**3) + 3*(x**2) - 11*x + 6;
+                },
+                factored: "P(x) = -(x + 2)(x - 1)^2(x - 3)",
+                yInt: "(0, 6)",
+                yIntMath: "P(0) = -(0+2)(0-1)^2(0-3) = 6",
+                xInt: "(-2, 0), (1, 0) \\text{ [bounce]}, (3, 0)",
+                eb: "\\text{Down on left, Down on right}",
+                ebMath: "-x^4",
+                inequalityPosStrict: "(-2, 1) \\cup (1, 3)",
+                inequalityPos: "[-2, 3]",
+                inequalityNegStrict: "(-\\infty, -2) \\cup (3, \\infty)",
+                inequalityNeg: "(-\\infty, -2] \\cup [3, \\infty)",
+                ineq1Label: "P(x) > 0",
+                ineq2Label: "P(x) \\ge 0",
+                ineq3Label: "P(x) < 0",
+                ineq4Label: "P(x) \\le 0",
+                points: [{x: -2, y: 0}, {x: 1, y: 0}, {x: 3, y: 0}, {x: 0, y: 6}],
+                holesList: [],
+                asymptotesList: [],
+                domainXMin: -15, domainXMax: 15
+            }
+        };
+
+        const asymptotePlugin = {
+            id: 'asymptotePlugin',
+            afterDraw(chart) {
+                const ctx = chart.ctx;
+                const xAxis = chart.scales.x;
+                const yAxis = chart.scales.y;
+                const asymptotes = chart.config.options.plugins.asymptotes || [];
+
+                ctx.save();
+                ctx.lineWidth = 1.5;
+                ctx.setLineDash([6, 6]);
+
+                asymptotes.forEach(asy => {
+                    if (asy.type === 'vertical') {
+                        const xPixel = xAxis.getPixelForValue(asy.value);
+                        ctx.strokeStyle = 'rgba(239, 68, 68, 0.8)'; // Red for VA
+                        ctx.beginPath();
+                        ctx.moveTo(xPixel, yAxis.top);
+                        ctx.lineTo(xPixel, yAxis.bottom);
+                        ctx.stroke();
+                    } else if (asy.type === 'horizontal') {
+                        const yPixel = yAxis.getPixelForValue(asy.value);
+                        ctx.strokeStyle = 'rgba(16, 185, 129, 0.8)'; // Green for HA
+                        ctx.beginPath();
+                        ctx.moveTo(xAxis.left, yPixel);
+                        ctx.lineTo(xAxis.right, yPixel);
+                        ctx.stroke();
+                    } else if (asy.type === 'slant') {
+                        ctx.strokeStyle = 'rgba(249, 115, 22, 0.8)'; // Orange for SA
+                        ctx.beginPath();
+                        const xMin = xAxis.min;
+                        const xMax = xAxis.max;
+                        const yMinVal = asy.m * xMin + asy.b;
+                        const yMaxVal = asy.m * xMax + asy.b;
+                        ctx.moveTo(xAxis.getPixelForValue(xMin), yAxis.getPixelForValue(yMinVal));
+                        ctx.lineTo(xAxis.getPixelForValue(xMax), yAxis.getPixelForValue(yMaxVal));
+                        ctx.stroke();
+                    }
+                });
+                ctx.restore();
+            }
+        };
+
+        function renderStaticChart(canvasId, preset) {
+            const ctx = document.getElementById(canvasId).getContext('2d');
+            const dataPoints = [];
+            const step = 0.05;
+            for (let x = preset.domainXMin; x <= preset.domainXMax; x += step) {
+                const y = preset.eval(x);
+                dataPoints.push({ x: Number(x.toFixed(2)), y: y });
+            }
+
+            new Chart(ctx, {
+                type: 'line',
+                data: {
+                    datasets: [{
+                        label: preset.name,
+                        data: dataPoints,
+                        borderColor: '#3b82f6',
+                        borderWidth: 2.5,
+                        fill: false,
+                        pointRadius: 0,
+                        tension: 0.1
+                    }, {
+                        label: 'Key Points',
+                        data: preset.points,
+                        backgroundColor: '#ef4444',
+                        pointRadius: 5,
+                        pointStyle: 'circle',
+                        type: 'scatter'
+                    }, {
+                        label: 'Holes',
+                        data: preset.holesList,
+                        backgroundColor: '#ffffff',
+                        borderColor: '#3b82f6',
+                        borderWidth: 2,
+                        pointRadius: 6,
+                        pointStyle: 'circle',
+                        type: 'scatter'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            type: 'linear',
+                            position: 'center',
+                            min: preset.domainXMin,
+                            max: preset.domainXMax,
+                            grid: { color: '#f1f5f9' },
+                            ticks: { font: { size: 10 } }
+                        },
+                        y: {
+                            type: 'linear',
+                            position: 'center',
+                            min: -15,
+                            max: 15,
+                            grid: { color: '#f1f5f9' },
+                            ticks: { font: { size: 10 } }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        asymptotes: preset.asymptotesList
+                    }
+                },
+                plugins: [asymptotePlugin]
+            });
+        }
+
+        window.onload = function() {
+            // Render Math Overview formulas
+            renderMath("c", "math-c");
+            renderMath("y", "math-y");
+            renderMath("y", "math-yaxis");
+            renderMath("f(0)", "math-yint-form");
+            renderMath("x", "math-xaxis");
+            renderMath("x", "math-xva");
+            renderMath("N \\text{ vs } D", "math-deg");
+            renderMath("y = 0", "math-ha0");
+            renderMath("y = \\frac{a_n}{b_m}", "math-haratio");
+            renderMath("y = \\text{poly}", "math-salong");
+            renderMath("(+)/(-)", "math-sign");
+
+            // Render Sign Chart Infinities
+            renderMath("-\\infty", "ex1-inf1");
+            renderMath("\\infty", "ex1-inf2");
+            renderMath("-\\infty", "ex2-inf1");
+            renderMath("\\infty", "ex2-inf2");
+            renderMath("-\\infty", "ex3-inf1");
+            renderMath("\\infty", "ex3-inf2");
+
+            // Render Example 1
+            renderMath(presets.ex1.name, "ex1-title");
+            renderMath(presets.ex1.factored, "ex1-factored");
+            renderMath(presets.ex1.yInt, "ex1-yint");
+            renderMath(presets.ex1.yIntMath, "ex1-yint-math");
+            renderMath(presets.ex1.xInt, "ex1-xint");
+            renderMath(presets.ex1.xIntMath, "ex1-xint-math");
+            renderMath(presets.ex1.va, "ex1-va");
+            renderMath(presets.ex1.vaMath, "ex1-va-math");
+            renderMath(presets.ex1.ha, "ex1-ha");
+            renderMath(presets.ex1.haMath, "ex1-ha-math");
+            renderMath(presets.ex1.ineq1Label, "ex1-ineq1-label");
+            renderMath(presets.ex1.ineq2Label, "ex1-ineq2-label");
+            renderMath(presets.ex1.ineq3Label, "ex1-ineq3-label");
+            renderMath(presets.ex1.ineq4Label, "ex1-ineq4-label");
+            renderMath(presets.ex1.inequalityPosStrict, "ex1-pos-strict");
+            renderMath(presets.ex1.inequalityPos, "ex1-pos");
+            renderMath(presets.ex1.inequalityNegStrict, "ex1-neg-strict");
+            renderMath(presets.ex1.inequalityNeg, "ex1-neg");
+            renderStaticChart("canvasEx1", presets.ex1);
+
+            // Render Example 2
+            renderMath(presets.ex2.name, "ex2-title");
+            renderMath(presets.ex2.factored, "ex2-factored");
+            renderMath(presets.ex2.groupMath, "ex2-group-math");
+            renderMath(presets.ex2.holes, "ex2-holes");
+            renderMath(presets.ex2.yInt, "ex2-yint");
+            renderMath(presets.ex2.yIntMath, "ex2-yint-math");
+            renderMath(presets.ex2.xInt, "ex2-xint");
+            renderMath(presets.ex2.xIntMath, "ex2-xint-math");
+            renderMath(presets.ex2.va, "ex2-va");
+            renderMath(presets.ex2.vaMath, "ex2-va-math");
+            renderMath(presets.ex2.sa, "ex2-sa");
+            renderMath(presets.ex2.saMath, "ex2-sa-math");
+            renderMath(presets.ex2.ineq1Label, "ex2-ineq1-label");
+            renderMath(presets.ex2.ineq2Label, "ex2-ineq2-label");
+            renderMath(presets.ex2.ineq3Label, "ex2-ineq3-label");
+            renderMath(presets.ex2.ineq4Label, "ex2-ineq4-label");
+            renderMath(presets.ex2.inequalityPosStrict, "ex2-pos-strict");
+            renderMath(presets.ex2.inequalityPos, "ex2-pos");
+            renderMath(presets.ex2.inequalityNegStrict, "ex2-neg-strict");
+            renderMath(presets.ex2.inequalityNeg, "ex2-neg");
+            renderStaticChart("canvasEx2", presets.ex2);
+
+            // Render Example 3
+            renderMath(presets.ex3.name, "ex3-title");
+            renderMath(presets.ex3.factored, "ex3-factored");
+            renderMath(presets.ex3.yInt, "ex3-yint");
+            renderMath(presets.ex3.yIntMath, "ex3-yint-math");
+            renderMath(presets.ex3.xInt, "ex3-xint");
+            renderMath(presets.ex3.eb, "ex3-eb");
+            renderMath(presets.ex3.ebMath, "ex3-eb-math");
+            renderMath(presets.ex3.ineq1Label, "ex3-ineq1-label");
+            renderMath(presets.ex3.ineq2Label, "ex3-ineq2-label");
+            renderMath(presets.ex3.ineq3Label, "ex3-ineq3-label");
+            renderMath(presets.ex3.ineq4Label, "ex3-ineq4-label");
+            renderMath(presets.ex3.inequalityPosStrict, "ex3-pos-strict");
+            renderMath(presets.ex3.inequalityPos, "ex3-pos");
+            renderMath(presets.ex3.inequalityNegStrict, "ex3-neg-strict");
+            renderMath(presets.ex3.inequalityNeg, "ex3-neg");
+            renderStaticChart("canvasEx3", presets.ex3);
+        };
+    </script>
+</body>
+</html>
