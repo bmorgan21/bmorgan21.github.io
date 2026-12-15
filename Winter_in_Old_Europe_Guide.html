@@ -1,0 +1,2067 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Winter in Old Europe: Amsterdam to London | Brian &amp; Riley Morgan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FAF8F3',
+                        parchment: '#F3EFEA',
+                        navy: '#1A2639',
+                        burgundy: '#8B2635',
+                        gold: '#C5A059',
+                        ink: '#22252A',
+                        slateink: '#4A515D'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF8F3;
+            color: #22252A;
+            font-family: 'Inter', system-ui, sans-serif;
+            line-height: 1.65;
+        }
+        h1, h2, h3, .font-editorial {
+            font-family: 'Playfair Display', Georgia, serif;
+            letter-spacing: -0.01em;
+        }
+        .double-border {
+            border: 1px solid #C5A059;
+            box-shadow: inset 0 0 0 3px #FAF8F3, inset 0 0 0 4px rgba(197, 160, 89, 0.45);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Cleaner day cards */
+        .day-card {
+            transition: box-shadow 0.2s ease;
+        }
+        .day-card:hover {
+            box-shadow: 0 8px 30px -8px rgba(26, 38, 57, 0.18);
+        }
+        .timeline-item {
+            transition: background-color 0.15s ease;
+        }
+        .timeline-item:hover {
+            background-color: #FAF8F3;
+        }
+        .day-photo {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 0.75rem;
+            border: 1px solid rgba(197, 160, 89, 0.45);
+        }
+        @media (min-width: 640px) {
+            .day-photo { height: 280px; }
+        }
+        figure figcaption { margin-top: 4px; font-size: 11px; color: #4A515D; }
+        figure[data-wiki]:empty { display: none; }
+        .stop-photo { margin-top: 0.75rem; max-width: 22rem; }
+        .stop-photo img { width: 100%; height: 200px; object-fit: cover; border-radius: 0.5rem; }
+        @media print {
+            .stop-photo img { height: 110px; }
+            body {
+                background-color: #FFFFFF !important;
+                color: #111111 !important;
+                font-size: 10.5pt;
+            }
+            .no-print { display: none !important; }
+            .print-break {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+            .day-body, .ledger-body { display: block !important; }
+            .shadow-sm, .shadow-md, .shadow-lg { box-shadow: none !important; }
+            section { margin-bottom: 1.5rem !important; }
+            .day-photo { height: 160px; }
+        }
+        .tabbar { display: none; }
+        @media (max-width: 767px) {
+            body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+            nav.sticky { display: none; }
+            header { padding-top: env(safe-area-inset-top); }
+            section[id], article[id] { scroll-margin-top: 12px; }
+            #copyToast { bottom: calc(76px + env(safe-area-inset-bottom)); }
+            .stop-photo { max-width: none; }
+            .tabbar { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: #1A2639; border-top: 2px solid #C5A059; padding-bottom: env(safe-area-inset-bottom); }
+            .tabbar a { color: #FAF8F3; text-align: center; font-size: 12px; font-weight: 600; padding: 8px 0; min-height: 60px; }
+            .tabbar span { display: block; font-size: 20px; }
+        }
+        @media print { .tabbar { display: none !important; } }
+    </style>
+</head>
+<body class="antialiased selection:bg-burgundy selection:text-white">
+
+    <!-- Toast Notification Banner -->
+    <div id="copyToast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-navy text-ivory text-xs font-semibold shadow-xl border border-gold/60 no-print">
+        <svg class="w-4 h-4 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+        <span id="copyToastText">Copied to clipboard</span>
+    </div>
+
+    <!-- HERO EDITORIAL MASTHEAD -->
+    <header class="bg-navy text-ivory border-b-4 border-gold relative overflow-hidden">
+        <!-- Custom Architectural SVG Skyline Silhouette -->
+        <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none" viewBox="0 0 1200 320" fill="none" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <path d="M0 280 H1200 M90 280 V140 L125 80 L160 140 V280 M210 280 V170 C210 140 260 140 260 170 V280 M520 280 V85 L548 30 L576 85 V280 M584 280 V85 L612 30 L640 85 V280 M870 280 V150 L915 105 L960 150 V280 M1030 280 V120 H1080 V280" stroke="#C5A059" stroke-width="2"/>
+            <circle cx="580" cy="155" r="24" stroke="#C5A059" stroke-width="1.5"/>
+        </svg>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-11 relative z-10">
+            <!-- Top Masthead Metadata -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-gold/30 text-xs uppercase tracking-[0.2em] text-gold font-semibold">
+                <div class="flex items-center gap-2">
+                    <span>A winter rail travel guide</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span class="hidden sm:inline text-ivory/80">Amsterdam to London</span>
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <span class="px-2.5 py-1 rounded bg-burgundy text-ivory tracking-wider">Travelers: Brian &amp; Riley Morgan</span>
+                    <button onclick="window.print()" class="no-print inline-flex items-center gap-1.5 px-3 py-1 rounded bg-ivory/10 hover:bg-ivory/20 text-ivory border border-gold/40 transition cursor-pointer">
+                        <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                        Print guide
+                    </button>
+                </div>
+            </div>
+
+            <!-- Main Editorial Title -->
+            <div class="mt-6 max-w-4xl">
+                <p class="text-gold font-semibold uppercase tracking-[0.18em] text-xs sm:text-sm mb-2">
+                    December 29, 2026 – January 9, 2027 • 12 Days / 11 Nights • Carry-On Only
+                </p>
+                <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ivory leading-tight">
+                    WINTER IN OLD EUROPE: <span class="italic font-normal text-gold">AMSTERDAM TO LONDON</span>
+                </h1>
+                <p class="mt-3 text-sm sm:text-base text-ivory/85 leading-relaxed max-w-3xl">
+                    Follow the low winter light from Amsterdam’s canals to Flemish guild houses, Cologne’s spires, Swiss castles and London’s river. Expect warm bakeries, long walks and vegetarian or chicken-friendly tables, with no red meat, pork or fish.
+                </p>
+            </div>
+
+            <!-- Route Summary Ribbon -->
+            <div class="mt-6 p-3.5 sm:p-4 rounded-xl bg-white/10 backdrop-blur-sm border border-gold/40">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span class="text-[11px] uppercase tracking-widest text-gold font-bold">Confirmed Corridor Sequence</span>
+                    <span class="text-[11px] font-semibold text-emerald-300">All 4 Flights • All 7 Rail Legs • All 5 Hotels Confirmed</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm font-medium text-ivory">
+                    <span class="px-2 py-0.5 rounded bg-navy/80 border border-gold/30">Boston (BOS)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2 py-0.5 rounded bg-navy/80 border border-gold/30">Keflavík</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2.5 py-0.5 rounded bg-burgundy border border-gold/60 font-semibold">Amsterdam (2N)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2.5 py-0.5 rounded bg-burgundy border border-gold/60 font-semibold">Ghent &amp; Bruges (3N)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2.5 py-0.5 rounded bg-burgundy border border-gold/60 font-semibold">Cologne (1N)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2.5 py-0.5 rounded bg-burgundy border border-gold/60 font-semibold">Lucerne &amp; Bellinzona (2N)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2 py-0.5 rounded bg-navy/80 border border-gold/30">Zürich</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2.5 py-0.5 rounded bg-burgundy border border-gold/60 font-semibold">London (2N)</span>
+                    <span class="text-gold">→</span>
+                    <span class="px-2 py-0.5 rounded bg-navy/80 border border-gold/30">BOS / Spain</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRIMARY NAVIGATION TABS -->
+    <nav class="sticky top-0 z-30 bg-ivory/95 backdrop-blur border-b border-gold/40 shadow-sm no-print">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-3 overflow-x-auto no-scrollbar">
+            <div class="flex items-center gap-2">
+                <a href="#overview-bookings" class="px-3.5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-navy text-ivory hover:bg-burgundy transition whitespace-nowrap">
+                    Overview &amp; Bookings
+                </a>
+                <a href="#day-by-day-guide" class="px-3.5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-parchment text-navy border border-gold/50 hover:bg-gold/20 transition whitespace-nowrap">
+                    Day-by-Day Guide
+                </a>
+                <a href="#transit-hotels" class="px-3.5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-parchment text-navy border border-gold/50 hover:bg-gold/20 transition whitespace-nowrap">
+                    Transit &amp; Hotels
+                </a>
+                <a href="#practical-dining" class="px-3.5 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-parchment text-navy border border-gold/50 hover:bg-gold/20 transition whitespace-nowrap">
+                    Practical &amp; Dining
+                </a>
+            </div>
+            <div class="hidden md:flex items-center gap-2 text-[11px] font-semibold text-slateink">
+                <span class="inline-block w-2 h-2 rounded-full bg-emerald-600"></span>
+                <span>12 / 12 Reservations Verified</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-16">
+
+        <!-- =================================================================== -->
+        <!-- SECTION 1: OVERVIEW & ROUTE CARTOGRAPHY                             -->
+        <!-- =================================================================== -->
+        <section id="overview-bookings" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-gold/40 pb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy">The journey</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-navy mt-0.5">Your Route at a Glance</h2>
+                </div>
+                <span class="text-xs font-semibold text-slateink">6 Countries • 4 Flights • 7 Rail Legs • 10 Hotel Nights</span>
+            </div>
+
+            <!-- Custom Inline SVG Illustrated Route Map -->
+            <div class="bg-parchment rounded-2xl p-4 sm:p-6 double-border shadow-sm print-break">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <h3 class="text-lg font-bold text-navy">Transatlantic &amp; Continental Rail Corridor (Dec 29 – Jan 9)</h3>
+                    <div class="flex flex-wrap items-center gap-4 text-xs font-semibold">
+                        <span class="inline-flex items-center gap-1.5 text-burgundy">
+                            <span class="w-4 h-0.5 bg-burgundy inline-block border-t-2 border-dashed border-burgundy"></span> Flight Segment
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 text-navy">
+                            <span class="w-4 h-1 bg-navy inline-block rounded"></span> High-Speed / Alpine Rail
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 text-amber-900">
+                            <span class="w-2.5 h-2.5 rounded-full bg-gold border border-navy inline-block"></span> Confirmed Hotel Base
+                        </span>
+                    </div>
+                </div>
+
+                <div class="w-full overflow-hidden rounded-xl bg-ivory border border-gold/40 p-2 sm:p-4">
+                    <svg viewBox="0 0 960 360" class="w-full h-auto" role="img" aria-label="Illustrated route map from Boston through Reykjavik, Amsterdam, Ghent, Cologne, Lucerne, Bellinzona, Zurich, and London">
+                        <!-- Subtle Map Grid -->
+                        <g stroke="#E5DEC9" stroke-width="1">
+                            <line x1="0" y1="72" x2="960" y2="72"/>
+                            <line x1="0" y1="144" x2="960" y2="144"/>
+                            <line x1="0" y1="216" x2="960" y2="216"/>
+                            <line x1="0" y1="288" x2="960" y2="288"/>
+                            <line x1="160" y1="0" x2="160" y2="360"/>
+                            <line x1="320" y1="0" x2="320" y2="360"/>
+                            <line x1="480" y1="0" x2="480" y2="360"/>
+                            <line x1="640" y1="0" x2="640" y2="360"/>
+                            <line x1="800" y1="0" x2="800" y2="360"/>
+                        </g>
+
+                        <!-- Compass Rose -->
+                        <g transform="translate(895, 58)">
+                            <circle cx="0" cy="0" r="24" fill="#FAF8F3" stroke="#C5A059" stroke-width="1.5"/>
+                            <polygon points="0,-18 4,-4 18,0 4,4 0,18 -4,4 -18,0 -4,-4" fill="#1A2639"/>
+                            <polygon points="0,-18 4,-4 0,0" fill="#8B2635"/>
+                            <text x="0" y="-27" text-anchor="middle" font-size="9" font-weight="bold" fill="#1A2639">N</text>
+                        </g>
+
+                        <!-- Flight Arcs -->
+                        <path d="M 75 230 Q 145 75 235 65" fill="none" stroke="#8B2635" stroke-width="2.2" stroke-dasharray="6,4"/>
+                        <path d="M 235 65 Q 355 55 465 110" fill="none" stroke="#8B2635" stroke-width="2.2" stroke-dasharray="6,4"/>
+                        <path d="M 675 245 Q 515 170 355 148" fill="none" stroke="#8B2635" stroke-width="2.2" stroke-dasharray="6,4"/>
+                        <path d="M 355 148 Q 290 95 235 65" fill="none" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3,4"/>
+                        <path d="M 235 65 Q 130 120 75 230" fill="none" stroke="#8B2635" stroke-width="1.8" stroke-dasharray="3,4"/>
+                        <!-- Riley onward to Spain -->
+                        <path d="M 355 148 Q 365 245 395 315" fill="none" stroke="#C5A059" stroke-width="2" stroke-dasharray="4,4"/>
+
+                        <!-- Rail Corridor -->
+                        <path d="M 465 110 L 442 145 L 415 165" fill="none" stroke="#1A2639" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M 415 165 L 382 162" fill="none" stroke="#1A2639" stroke-width="2.5" stroke-dasharray="4,2"/>
+                        <path d="M 415 165 L 448 182 L 555 182" fill="none" stroke="#1A2639" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M 555 182 L 605 242 L 642 272" fill="none" stroke="#1A2639" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M 642 272 L 668 320" fill="none" stroke="#1A2639" stroke-width="2.8" stroke-dasharray="4,2"/>
+                        <path d="M 642 272 L 675 245" fill="none" stroke="#1A2639" stroke-width="3.5" stroke-linecap="round"/>
+
+                        <!-- City Nodes -->
+                        <circle cx="75" cy="230" r="7" fill="#1A2639" stroke="#C5A059" stroke-width="2"/>
+                        <text x="75" y="252" text-anchor="middle" font-size="11" font-weight="bold" fill="#1A2639">Boston (BOS)</text>
+                        <text x="75" y="265" text-anchor="middle" font-size="9" fill="#4A515D">Dec 29 &amp; Jan 9</text>
+
+                        <circle cx="235" cy="65" r="6" fill="#8B2635" stroke="#FAF8F3" stroke-width="2"/>
+                        <text x="235" y="48" text-anchor="middle" font-size="11" font-weight="bold" fill="#8B2635">Reykjavík (KEF)</text>
+                        <text x="235" y="83" text-anchor="middle" font-size="9" fill="#4A515D">Icelandair Hub</text>
+
+                        <circle cx="355" cy="148" r="8" fill="#C5A059" stroke="#1A2639" stroke-width="2.5"/>
+                        <text x="332" y="132" text-anchor="end" font-size="12" font-weight="bold" fill="#1A2639">London (2N)</text>
+                        <text x="332" y="145" text-anchor="end" font-size="9" fill="#8B2635" font-weight="600">Jan 7–9 • Mercure Paddington</text>
+
+                        <circle cx="395" cy="315" r="5" fill="#C5A059" stroke="#1A2639" stroke-width="1.5"/>
+                        <text x="383" y="328" text-anchor="end" font-size="9.5" font-weight="bold" fill="#8B2635">Spain (MIT IAP)</text>
+                        <text x="383" y="340" text-anchor="end" font-size="8.5" fill="#4A515D">Riley Jan 9 Onward</text>
+
+                        <circle cx="465" cy="110" r="8" fill="#C5A059" stroke="#1A2639" stroke-width="2.5"/>
+                        <text x="480" y="106" text-anchor="start" font-size="12" font-weight="bold" fill="#1A2639">Amsterdam (2N)</text>
+                        <text x="480" y="119" text-anchor="start" font-size="9" fill="#8B2635" font-weight="600">Dec 30–Jan 1 • ibis Centre</text>
+
+                        <circle cx="442" cy="145" r="4.5" fill="#1A2639"/>
+                        <text x="454" y="148" text-anchor="start" font-size="9.5" fill="#4A515D">Antwerp (Transfer)</text>
+
+                        <circle cx="415" cy="165" r="8" fill="#C5A059" stroke="#1A2639" stroke-width="2.5"/>
+                        <circle cx="382" cy="162" r="5" fill="#8B2635"/>
+                        <text x="372" y="182" text-anchor="end" font-size="11.5" font-weight="bold" fill="#1A2639">Ghent (3N) &amp; Bruges</text>
+                        <text x="372" y="195" text-anchor="end" font-size="9" fill="#8B2635" font-weight="600">Jan 1–4 • ibis St Baafs</text>
+
+                        <circle cx="555" cy="182" r="8" fill="#C5A059" stroke="#1A2639" stroke-width="2.5"/>
+                        <text x="568" y="178" text-anchor="start" font-size="12" font-weight="bold" fill="#1A2639">Cologne (1N)</text>
+                        <text x="568" y="191" text-anchor="start" font-size="9" fill="#8B2635" font-weight="600">Jan 4–5 • Mondial Am Dom</text>
+
+                        <circle cx="605" cy="242" r="4.5" fill="#1A2639"/>
+                        <text x="594" y="245" text-anchor="end" font-size="9.5" fill="#4A515D">Basel SBB</text>
+
+                        <circle cx="642" cy="272" r="8" fill="#C5A059" stroke="#1A2639" stroke-width="2.5"/>
+                        <text x="628" y="276" text-anchor="end" font-size="12" font-weight="bold" fill="#1A2639">Lucerne (2N)</text>
+                        <text x="628" y="289" text-anchor="end" font-size="9" fill="#8B2635" font-weight="600">Jan 5–7 • Waldstaetterhof</text>
+
+                        <circle cx="668" cy="320" r="6" fill="#8B2635" stroke="#FAF8F3" stroke-width="2"/>
+                        <text x="680" y="323" text-anchor="start" font-size="11" font-weight="bold" fill="#8B2635">Bellinzona (Jan 6)</text>
+                        <text x="680" y="335" text-anchor="start" font-size="9" fill="#4A515D">Gotthard Base Tunnel &amp; Castles</text>
+
+                        <circle cx="675" cy="245" r="5" fill="#1A2639"/>
+                        <text x="687" y="248" text-anchor="start" font-size="10" font-weight="600" fill="#1A2639">Zürich (ZRH)</text>
+                    </svg>
+                </div>
+
+                <!-- 4 Editorial Pillars -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-5">
+                    <div class="p-3.5 rounded-xl bg-ivory border border-gold/40">
+                        <div class="text-xs font-bold uppercase tracking-wider text-burgundy">100% Locked Logistics</div>
+                        <p class="text-xs text-slateink mt-1 leading-relaxed">
+                            Every transatlantic flight, cross-border ICE/Eurocity/SBB train, and twin-bed hotel across all 5 bases is confirmed with seat reservations.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-ivory border border-gold/40">
+                        <div class="text-xs font-bold uppercase tracking-wider text-burgundy">Carry-On Mobility</div>
+                        <p class="text-xs text-slateink mt-1 leading-relaxed">
+                            Osprey Farpoint 40L + 15L daypack setup compliant with Icelandair’s <strong>20×40×55 cm / 10 kg</strong> limit for effortless 4–12 min station transfers.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-ivory border border-gold/40">
+                        <div class="text-xs font-bold uppercase tracking-wider text-burgundy">Breads, Pastries &amp; Dining</div>
+                        <p class="text-xs text-slateink mt-1 leading-relaxed">
+                            Every stop pairs artisan local bakeries (stroopwafels, cuberdons, Bretzeln, Gipfeli, scones) with vetted vegetarian &amp; chicken/turkey meals.
+                        </p>
+                    </div>
+                    <div class="p-3.5 rounded-xl bg-ivory border border-gold/40">
+                        <div class="text-xs font-bold uppercase tracking-wider text-burgundy">Dietary Guardrails</div>
+                        <p class="text-xs text-slateink mt-1 leading-relaxed">
+                            Tailored for <strong>Riley (Vegetarian)</strong> and <strong>Brian (Chicken/Turkey/Vegetarian)</strong> — strictly <strong>NO red meat, pork, or fish</strong> anywhere.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- SECTION 2: DAY-BY-DAY WALKING & CULINARY ITINERARY (DAYS 1–12)      -->
+        <!-- =================================================================== -->
+        <section id="day-by-day-guide" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-gold/40 pb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy">Explore</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-navy mt-0.5">Twelve Days, City by City</h2>
+                    <p class="text-xs text-slateink mt-1">
+                        Walk each city with bakery stops, places to eat and ideas for when the weather or your mood changes.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 no-print">
+                    <button id="toggleAllDaysBtn" class="px-3.5 py-2 rounded-lg text-xs font-bold bg-navy text-ivory hover:bg-burgundy transition cursor-pointer">
+                        Collapse All Days
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sticky Day & City Jump Bar -->
+            <div class="bg-parchment/90 p-2.5 rounded-xl border border-gold/40 no-print space-y-2">
+                <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-slateink px-1.5 shrink-0">Filter Region:</span>
+                    <button data-region="all" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-burgundy text-ivory transition cursor-pointer whitespace-nowrap">All 12 Days</button>
+                    <button data-region="netherlands" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap">Netherlands (Dec 29–31)</button>
+                    <button data-region="belgium" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap">Belgium (Jan 1–3)</button>
+                    <button data-region="germany" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap">Germany (Jan 4)</button>
+                    <button data-region="switzerland" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap">Switzerland (Jan 5–6)</button>
+                    <button data-region="uk" class="region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap">London (Jan 7–9)</button>
+                </div>
+                <div class="flex items-center gap-1 overflow-x-auto no-scrollbar pt-1 border-t border-gold/25">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-slateink px-1.5 shrink-0">Jump to Date:</span>
+                    <div id="dayJumpPills" class="flex items-center gap-1"></div>
+                </div>
+            </div>
+
+            <!-- Itinerary Days Container -->
+            <div id="itineraryDaysContainer" class="space-y-6"></div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- SECTION 3: TRANSIT & HOTELS CONFIRMATION LEDGER                     -->
+        <!-- =================================================================== -->
+        <section id="transit-hotels" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-gold/40 pb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy">Plan</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-navy mt-0.5">Getting There and Where You’ll Sleep</h2>
+                    <p class="text-xs text-slateink mt-1">
+                        Click any seat code, address, or phone number to copy directly to clipboard.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 no-print">
+                    <button id="toggleAllLedgerBtn" class="px-3.5 py-2 rounded-lg text-xs font-bold bg-navy text-ivory hover:bg-burgundy transition cursor-pointer">
+                        Collapse All Cards
+                    </button>
+                </div>
+            </div>
+
+            <!-- Ledger Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2 no-print">
+                <span class="text-xs font-bold uppercase tracking-wider text-slateink mr-1">Filter Category:</span>
+                <button data-ledger="all" class="ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy text-ivory cursor-pointer transition">All Bookings (12)</button>
+                <button data-ledger="flight" class="ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-parchment text-navy border border-gold/40 hover:bg-gold/20 cursor-pointer transition">Flights (3)</button>
+                <button data-ledger="rail" class="ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-parchment text-navy border border-gold/40 hover:bg-gold/20 cursor-pointer transition">Rail Tickets (4)</button>
+                <button data-ledger="hotel" class="ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-parchment text-navy border border-gold/40 hover:bg-gold/20 cursor-pointer transition">Hotels (5 Confirmed)</button>
+            </div>
+
+            <!-- Master Ledger Cards Grid -->
+            <div id="ledgerContainer" class="space-y-4"></div>
+        </section>
+
+        <!-- =================================================================== -->
+        <!-- SECTION 4: PRACTICAL & DINING (BAKERIES, MEALS, PHRASES & PACKING)  -->
+        <!-- =================================================================== -->
+        <section id="practical-dining" class="space-y-10">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-gold/40 pb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-burgundy">Local know-how</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-navy mt-0.5">Eat, Speak and Pack Like a Local</h2>
+                </div>
+                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-900 text-ivory">Riley: Vegetarian • Brian: Chicken/Turkey/Veg</span>
+            </div>
+
+            <!-- City-by-City Culinary Directory (Breads & Pastries + Lunch & Dinner) -->
+            <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                    <h3 class="text-xl font-bold text-navy">City-by-City Breads, Pastries, Lunch &amp; Dinner Directory</h3>
+                    <span class="text-xs text-slateink">Zero Red Meat, Pork, or Fish</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="diningGuideContainer"></div>
+            </div>
+
+            <!-- Local Phrases & Currency Quick-Reference -->
+            <div class="bg-parchment rounded-2xl p-5 sm:p-6 border border-gold/50 shadow-sm print-break space-y-4">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gold/30 pb-3">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-burgundy">Linguistic &amp; Currency Field Card</span>
+                        <h3 class="text-xl font-bold text-navy mt-0.5">Local Phrases &amp; Currency Quick-Reference (With Phonetics)</h3>
+                    </div>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold">
+                        <span class="px-2.5 py-1 rounded bg-navy text-gold">EUR (€) • NL, BE, DE, ES</span>
+                        <span class="px-2.5 py-1 rounded bg-navy text-gold">CHF • Switzerland</span>
+                        <span class="px-2.5 py-1 rounded bg-navy text-gold">GBP (£) • UK</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="phraseCurrencyContainer"></div>
+            </div>
+
+            <!-- Packing Checklist & Critical Rail Rules -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Interactive Carry-On Packing Checklist -->
+                <div class="lg:col-span-7 bg-parchment rounded-2xl p-5 sm:p-6 border border-gold/50 shadow-sm print-break">
+                    <div class="flex items-center justify-between gap-2 pb-3 border-b border-gold/30">
+                        <div>
+                            <h3 class="text-lg font-bold text-navy">Interactive Carry-On &amp; Pre-Trip Checklist</h3>
+                            <p class="text-xs text-slateink">Osprey Farpoint 40L + 15L Daypack • 10 kg Icelandair Cabin Limit</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span id="checklistProgress" class="px-2.5 py-1 rounded-lg bg-navy text-gold text-xs font-bold">0 / 16</span>
+                            <button id="resetChecklistBtn" class="no-print text-xs font-semibold text-burgundy hover:underline cursor-pointer">Reset</button>
+                        </div>
+                    </div>
+
+                    <div id="packingChecklistContainer" class="mt-4 space-y-4"></div>
+                </div>
+
+                <!-- Critical Transit Rules & Power Adapters -->
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="bg-navy text-ivory rounded-2xl p-5 border border-gold/50 shadow-sm print-break">
+                        <h3 class="text-lg font-bold text-gold mb-3">Critical Rail &amp; Gate Rules</h3>
+                        <ul class="space-y-3 text-xs leading-relaxed text-ivory/90">
+                            <li class="pb-2.5 border-b border-gold/20">
+                                <strong class="text-gold block uppercase tracking-wider">1. Jan 1 NS International Station Gates:</strong>
+                                Open Dutch station fare gates using the <strong>NS International app barcode</strong> or a <strong>printed paper ticket</strong>. Do <em>not</em> scan a zoomed PDF on your phone screen or tap a contactless credit card at the gate.
+                            </li>
+                            <li class="pb-2.5 border-b border-gold/20">
+                                <strong class="text-gold block uppercase tracking-wider">2. Tight Platform Transfers:</strong>
+                                <strong>Jan 1 Schiphol:</strong> 7 min (Track 4 → Track 5–6).<br>
+                                <strong>Jan 1 Antwerp:</strong> 12 min (Track 24 → Track 3).<br>
+                                <strong>Jan 6 Arth-Goldau:</strong> 4 min (18:11 → 18:15). Stand at carriage doors before stopping.
+                            </li>
+                            <li class="pb-2.5 border-b border-gold/20">
+                                <strong class="text-gold block uppercase tracking-wider">3. Airline Cabin Limits (Carry-On Only):</strong>
+                                <strong>Icelandair:</strong> 20×40×55 cm (max 10 kg) + personal item.<br>
+                                <strong>British Airways:</strong> 25×45×56 cm (max 23 kg) + personal item.
+                            </li>
+                            <li>
+                                <strong class="text-gold block uppercase tracking-wider">4. Sat Jan 9 London Heathrow Split:</strong>
+                                Heathrow Express (15 min) or Elizabeth Line (~28 min) from Paddington right outside Mercure London Paddington. Brian departs LHR at <strong>12:15 (FI451)</strong>; Riley departs for Spain (MIT IAP).
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-parchment rounded-2xl p-5 border border-gold/50 shadow-sm print-break">
+                        <h3 class="text-base font-bold text-navy mb-2">Power Adapters &amp; Mobile Apps</h3>
+                        <div class="space-y-2 text-xs text-slateink leading-relaxed">
+                            <p><strong class="text-navy">Type C / E / F (2-Pin Europlug):</strong> Netherlands, Belgium, Germany (and ungrounded 2-pin chargers in Switzerland).</p>
+                            <p><strong class="text-navy">Type J (3-Pin Swiss):</strong> Switzerland (Lucerne &amp; Bellinzona) for grounded plugs.</p>
+                            <p><strong class="text-navy">Type G (3-Blade UK):</strong> London (Jan 7–9).</p>
+                            <p><strong class="text-navy">Required Apps:</strong> <strong>NS International</strong>, <strong>SNCB</strong>, <strong>DB Navigator</strong>, <strong>SBB Mobile</strong>, <strong>ALL Accor</strong>, <strong>Icelandair</strong>, and <strong>British Airways</strong>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-navy text-ivory/80 border-t-4 border-gold py-8 mt-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+            <div>
+                <span class="font-editorial text-base font-bold text-gold">WINTER IN OLD EUROPE: AMSTERDAM TO LONDON</span>
+                <p class="mt-0.5 text-ivory/70">Confirmed Expedition Dossier • Brian Morgan &amp; Riley Morgan • Dec 29, 2026 – Jan 9, 2027</p>
+            </div>
+            <div class="text-left sm:text-right text-ivory/70">
+                <p>Boston • Reykjavík • Amsterdam • Ghent • Bruges • Cologne • Lucerne • Bellinzona • Zürich • London</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT DATA & INTERACTIVITY -->
+    <script>
+        // =====================================================================
+        // 1. ALL 12 CONFIRMED BOOKINGS & LOGISTICS MASTER LEDGER
+        // =====================================================================
+        const ledgerItems = [
+            {
+                id: 'bk-1',
+                category: 'flight',
+                dateLabel: 'Tue, Dec 29 – Wed, Dec 30, 2026',
+                title: '1. Outbound Flight: Boston (BOS) → Reykjavík (KEF) → Amsterdam (AMS)',
+                provider: 'Icelandair • Flights FI630 & FI500 (10h 05m, Economy)',
+                cost: 'Confirmed • Carry-On Only',
+                copyBadges: [
+                ],
+                segments: [
+                    'Tue Dec 29 • 19:50 Boston (BOS) → 04:50 (+1) Reykjavík (KEF) — Icelandair FI630',
+                    'Wed Dec 30 • 07:40 Reykjavík (KEF) → 11:55 Amsterdam (AMS) — Icelandair FI500'
+                ],
+                notes: 'Baggage: 1 personal item + 1 cabin bag (20 × 40 × 55 cm, max 10 kg) per traveler. No checked bags. Seats assigned at online check-in (24h prior).'
+            },
+            {
+                id: 'bk-2',
+                category: 'hotel',
+                dateLabel: 'Wed, Dec 30, 2026 – Fri, Jan 1, 2027 (2 Nights)',
+                title: '2. Amsterdam Hotel: ibis Amsterdam Centre',
+                provider: 'Accor Hotels • Check-in 15:00 | Check-out 12:00',
+                cost: 'Confirmed',
+                copyBadges: [
+                    { label: 'Stationsplein 49, 1012 AB Amsterdam, Netherlands', value: 'Stationsplein 49, 1012 AB Amsterdam, Netherlands' },
+                    { label: '+31 020/7219172', value: '+31 020/7219172' },
+                    { label: 'H1556@accor.com', value: 'H1556@accor.com' }
+                ],
+                segments: [
+                    'Room: Cosy room with 2 single beds (2 adults)',
+                    'Location: Directly beside Amsterdam Centraal Station (~5 min walk)'
+                ],
+                notes: 'Drop carry-on packs at the front desk upon midday arrival from Schiphol before walking into the Jordaan and Canal Ring.'
+            },
+            {
+                id: 'bk-3',
+                category: 'rail',
+                dateLabel: 'Fri, Jan 1, 2027 (2h 44m)',
+                title: '3. Train: Amsterdam Centraal → Ghent (Gent St Pieters)',
+                provider: 'NS International / Eurocity Direct / SNCB • 2nd Class (Free Seating)',
+                cost: 'Confirmed • 2 Passengers',
+                copyBadges: [
+                ],
+                segments: [
+                    'Leg 1: SPR 8243 Amsterdam Centraal (11:48, Track 11a) → Schiphol Airport (12:05, Track 4) [7 min transfer]',
+                    'Leg 2: ECD 9536 Schiphol Airport (12:12, Track 5-6) → Antwerpen Centraal (13:23, Track 24) [12 min transfer]',
+                    'Leg 3: IC 19720 Antwerpen Centraal (13:35, Track 3) → Gent St Pieters (14:32, Track 6)'
+                ],
+                notes: 'CRITICAL GATE RULE: Open station gates using the NS International app barcode or a printed paper ticket. Do NOT scan a zoomed PDF on your phone screen or tap a contactless credit card.'
+            },
+            {
+                id: 'bk-4',
+                category: 'hotel',
+                dateLabel: 'Fri, Jan 1 – Mon, Jan 4, 2027 (3 Nights)',
+                title: '4. Ghent Hotel: ibis Gent Centrum St Baafs Kathedraal',
+                provider: 'Accor Hotels • Check-in 15:00 | Check-out 12:00',
+                cost: 'Confirmed',
+                copyBadges: [
+                    { label: 'Limburgstraat 2, 9000 Gent, Belgium', value: 'Limburgstraat 2, 9000 Gent, Belgium' },
+                    { label: '+32 9/2330000', value: '+32 9/2330000' },
+                    { label: 'H0961@accor.com', value: 'H0961@accor.com' }
+                ],
+                segments: [
+                    'Room: Room with 2 single beds (2 adults)',
+                    'Location: Directly beside Saint Bavo’s Cathedral in Ghent’s historic core'
+                ],
+                notes: 'Take Tram T1/T3 from Gent-Sint-Pieters station to the historic center (~14 min).'
+            },
+            {
+                id: 'bk-5',
+                category: 'rail',
+                dateLabel: 'Mon, Jan 4, 2027 (2h 49m)',
+                title: '5. Train: Ghent (Gent St Pieters) → Brussels → Cologne (Köln Hbf)',
+                provider: 'Deutsche Bahn (Super Sparpreis Europa, 2nd Class)',
+                cost: 'Confirmed • 2 Passengers',
+                copyBadges: [
+                    { label: 'ICE 15: Coach 24, Seats 103 & 104', value: 'Coach 24, Seats 103 & 104' },
+                ],
+                segments: [
+                    'Leg 1: Depart Gent St Pieters 09:26 → connect at Bruxelles Midi',
+                    'Leg 2: ICE 15 depart Bruxelles Midi 10:25 → arrive Köln Hbf 12:15 (Coach/Wg. 24, Seats/Pl. 103 & 104, Handybereich)'
+                ],
+                notes: 'Train-specific Super Sparpreis ticket on ICE 15. Seats reserved in Coach 24.'
+            },
+            {
+                id: 'bk-6',
+                category: 'hotel',
+                dateLabel: 'Mon, Jan 4 – Tue, Jan 5, 2027 (1 Night)',
+                title: '6. Cologne Hotel: Mondial Am Dom Hotel Cologne - MGallery Collection',
+                provider: 'Accor Hotels • Check-in 15:00 | Check-out 12:00',
+                cost: 'Confirmed • City tax due at hotel: EUR 6.08',
+                copyBadges: [
+                    { label: 'Kurt-Hackenberg-Platz 1, 50667 Cologne, Germany', value: 'Kurt-Hackenberg-Platz 1, 50667 Cologne, Germany' },
+                    { label: '+49 221/20630', value: '+49 221/20630' },
+                    { label: 'H1306@accor.com', value: 'H1306@accor.com' }
+                ],
+                segments: [
+                    'Room: Standard room with 2 single beds (2 adults)',
+                    'Location: ~300m / 5 min walk from Köln Hbf and right beside Cologne Cathedral (Kölner Dom)'
+                ],
+                notes: 'Zero transit needed in Cologne—walk straight out of Köln Hbf past the Cathedral spires to check in.'
+            },
+            {
+                id: 'bk-7',
+                category: 'rail',
+                dateLabel: 'Tue, Jan 5, 2027 (5h 10m)',
+                title: '7. Train: Cologne (Köln Hbf) → Basel SBB → Lucerne (Luzern)',
+                provider: 'Deutsche Bahn (Super Sparpreis Europa, 2nd Class)',
+                cost: 'Confirmed • 2 Passengers',
+                copyBadges: [
+                ],
+                segments: [
+                    'Leg 1: ICE 103 depart Köln Hbf 08:55 → arrive Basel SBB 12:47 | Coach (Wg.) 6, Seats (Pl.) 123 & 124',
+                    'Leg 2: IC/Train 675 depart Basel SBB 13:04 → arrive Luzern 14:05 | Coach (Wg.) 4, Seats (Pl.) 45 & 46 (2 Window seats)'
+                ],
+                notes: 'Scenic highlight: Sit on the left side heading south between Koblenz and Bingen for Rhine Gorge castles and the Lorelei rock.'
+            },
+            {
+                id: 'bk-8',
+                category: 'hotel',
+                dateLabel: 'Tue, Jan 5 – Thu, Jan 7, 2027 (2 Nights)',
+                title: '8. Lucerne Hotel: Waldstaetterhof Swiss Quality Hotel',
+                provider: 'Expedia Booking • Check-in 15:00 | Check-out 11:00',
+                cost: 'Confirmed • Local fees due at hotel: ~$23.64 (CHF 5.10/person/night)',
+                copyBadges: [
+                    { label: 'Zentralstrasse 4, 6004 Lucerne, Switzerland', value: 'Zentralstrasse 4, 6004 Lucerne, Switzerland' },
+                    { label: '+41 41 227 12 71', value: '+41 41 227 12 71' }
+                ],
+                segments: [
+                    'Room: Comfort Room (2 adults — request separate twin mattresses/duvets if desired)',
+                    'Location: ~100m (2–3 min flat walk) south of Luzern station'
+                ],
+                notes: 'Local city & resort fees paid at check-in include the Lucerne Visitor Card for free local Zone 10 bus/train transit.'
+            },
+            {
+                id: 'bk-9',
+                category: 'rail',
+                dateLabel: 'Wed, Jan 6, 2027 (Alpine Excursion)',
+                title: '9. Day Trip Rail: Luzern ↔ Bellinzona (Gotthard Corridor)',
+                provider: 'SBB Swiss Federal Railways (2nd Class Sparbillett, Train-Specific)',
+                cost: 'Confirmed • 2 Passengers (Train-Specific)',
+                copyBadges: [
+                ],
+                segments: [
+                    'Outbound: IR 2315 depart Luzern 09:18 → arrive Bellinzona 12:00',
+                    'Return: IC 886 depart Bellinzona 17:17 → arrive Arth-Goldau 18:11; transfer to IR 2332 depart Arth-Goldau 18:15 → arrive Luzern 18:41'
+                ],
+                notes: 'Watch the crisp 4-minute transfer at Arth-Goldau (18:11 → 18:15) on the return journey.'
+            },
+            {
+                id: 'bk-10',
+                category: 'rail',
+                dateLabel: 'Thu, Jan 7, 2027 (Rail + Flight)',
+                title: '10. Train to Zürich Airport & Flight to London Heathrow (LHR)',
+                provider: 'SBB Swiss Federal Railways + British Airways BA713 (1h 55m, Economy)',
+                cost: 'Confirmed',
+                copyBadges: [
+                ],
+                segments: [
+                    'Rail Leg 1: IR 2616 depart Luzern 09:09 → arrive Zürich HB 09:51',
+                    'Rail Leg 2: IR 3263 depart Zürich HB 10:08 → arrive Zürich Flughafen 10:21',
+                    'Flight: British Airways BA713 Zürich (ZRH) 12:45 → London Heathrow (LHR) 13:40 (Direct)',
+                    'Airport Transfer: Heathrow Express (15 min) or Elizabeth Line (~28 min) directly into London Paddington'
+                ],
+                notes: 'BA Baggage: 1 personal item + 1 cabin bag (25 × 45 × 56 cm), no checked bags. Gain 1 hour entering UK timezone.'
+            },
+            {
+                id: 'bk-11',
+                category: 'hotel',
+                dateLabel: 'Thu, Jan 7 – Sat, Jan 9, 2027 (2 Nights)',
+                title: '11. London Hotel: Mercure London Paddington Hotel',
+                provider: 'Accor Hotels • Check-in 15:00 | Check-out 11:00',
+                cost: 'Confirmed',
+                copyBadges: [
+                    { label: '144 Praed Street, Paddington, W2 1HU London, UK', value: '144 Praed Street, Paddington, W2 1HU London, UK' },
+                    { label: '+44 207/7068888', value: '+44 207/7068888' },
+                    { label: 'stay@mercurepaddington.com', value: 'stay@mercurepaddington.com' }
+                ],
+                segments: [
+                    'Room: Standard Room with two single beds (2 adults)',
+                    'Location: Directly next to Paddington Station (~1–2 min walk)'
+                ],
+                notes: 'Request a high-floor quiet room away from Praed Street at check-in. Steps from Heathrow Express, Elizabeth Line, and 4 Underground lines.'
+            },
+            {
+                id: 'bk-12',
+                category: 'flight',
+                dateLabel: 'Sat, Jan 9, 2027 (10h 35m)',
+                title: '12. Return Flight: London Heathrow (LHR) → Reykjavík (KEF) → Boston (BOS)',
+                provider: 'Icelandair • Flights FI451 & FI631 (Economy)',
+                cost: 'Confirmed',
+                copyBadges: [
+                ],
+                segments: [
+                    'Sat Jan 9 • 12:15 London Heathrow (LHR) → 15:30 Reykjavík (KEF) — Icelandair FI451',
+                    'Sat Jan 9 • 17:00 Reykjavík (KEF) → 17:50 Boston (BOS) — Icelandair FI631'
+                ],
+                notes: 'Baggage: 1 personal item + 1 cabin bag (20 × 40 × 55 cm, max 10 kg), no checked bags. Note: Riley departs LHR separately on British Airways for her MIT IAP program in Spain.'
+            }
+        ];
+
+        // =====================================================================
+        // 2. DAY-BY-DAY WALKING & CULINARY ITINERARY (DEC 29 – JAN 9)
+        // =====================================================================
+        const itineraryDays = [
+            {
+                dayId: 'day-dec-29',
+                shortLabel: 'Dec 29',
+                dayNum: 'Day 1',
+                date: 'Tuesday, December 29, 2026',
+                region: 'netherlands',
+                locationBadge: 'Boston (BOS) → Reykjavík (KEF)',
+                title: 'Transatlantic Overnight Departure to Old Europe',
+                summary: "Your winter journey starts over the North Atlantic. Trade Boston Harbor for a night flight, a short Icelandic dawn and, by lunchtime tomorrow, the gabled houses of Amsterdam.",
+                tip: "Eat before boarding and try to sleep early. The first day in Europe is a long one.",
+                timeline: [
+                    {
+                        time: '17:00',
+                        title: 'Arrive Boston Logan (BOS) Terminal E',
+                        detail: 'Check in carry-on only (Osprey Farpoint 40L + 15L daypack; verify 20 × 40 × 55 cm & 10 kg cabin limit).',
+                        badge: 'Flight'
+                    },
+                    {
+                        time: '19:50',
+                        title: 'Depart Boston (BOS) → Reykjavík (KEF) on Icelandair FI630',
+                        detail: 'Overnight North Atlantic flight. Hydrate, rest, and set watches +6 hours to CET.',
+                        badge: 'FI630'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'BOS Terminal E Lounge / Quiet Gate Prep', detail: 'Settle into Gate E10–E12 early, download offline Google Maps/SBB/NS maps, and fill collapsible water bottles post-security.' },
+                    { title: 'KEF Morning Layover Stretch', detail: 'Walk the length of the Leifur Eiríksson Terminal concourse and browse 66°North or Icelandic wool knitwear before boarding FI500.' }
+                ],
+                culinary: {
+                    bakery: 'BOS Terminal E / Keflavík Transit: Grab Icelandic kleina (twisted cardamom doughnuts), cinnamon snails, or fresh sourdough rolls during your morning KEF layover.',
+                    lunch: 'In-Transit / Keflavík Airport (KEF): Skyr yogurt cups, Nordic rye-seed vegetarian cheese sandwiches, or chicken-avocado flatbreads during your 04:50–07:40 connection.',
+                    dinner: 'Pre-Flight Dinner at Boston Logan (BOS) Terminal E: Legal Sea Foods or Stephanie’s Terminal E (grilled chicken salad for Brian; vegetarian flatbread/pasta for Riley) + pack nut/fruit trail mix for the flight.'
+                }
+            },
+            {
+                dayId: 'day-dec-30',
+                shortLabel: 'Dec 30',
+                dayNum: 'Day 2',
+                date: 'Wednesday, December 30, 2026',
+                region: 'netherlands',
+                locationBadge: 'Amsterdam, Netherlands (Night 1 of 2)',
+                title: 'Golden Age Canals, Begijnhof, Nine Streets & Jordaan Walking Tour',
+                summary: "Amsterdam in winter is all lamplit bridges and tall, narrow houses leaning over dark water. Ease in on foot, from the hush of the Begijnhof to the small shops and brown cafés of the Jordaan.",
+                tip: "Watch the bike lanes. They move fast and are easy to mistake for pavement.",
+                timeline: [
+                    {
+                        time: '04:50 – 11:55',
+                        title: 'Keflavík Connection → Icelandair FI500 to Amsterdam (AMS)',
+                        detail: 'Connect at KEF (departs 07:40) and touch down at Amsterdam Schiphol at 11:55 CET. Clear Schengen passport control with carry-on packs.',
+                        badge: 'Arrives 11:55'
+                    },
+                    {
+                        time: '12:45',
+                        title: 'NS Sprinter Train to Centraal & Bag Drop at ibis Amsterdam Centre',
+                        detail: 'Board the 17-minute NS Sprinter train to Amsterdam Centraal and walk ~5 minutes west along the waterfront to Stationsplein 49 (room ready at 15:00).',
+                        badge: 'Hotel Check-in'
+                    },
+                    {
+                        time: '13:30',
+                        title: 'Walking Tour Part 1: Damrak, Royal Palace, Nieuwe Kerk & Hidden Begijnhof',
+                        detail: 'Walk south down Damrak to Dam Square to admire the 17th-century Dutch Classicist Royal Palace (Koninklijk Paleis) and Gothic Nieuwe Kerk exterior. Continue down Kalverstraat and slip through the unmarked wooden door into the tranquil 14th-century Begijnhof courtyard, home to Amsterdam’s oldest surviving wooden house (Houten Huys, c. 1528).',
+                        badge: 'Old Core Walk'
+                    },
+                    {
+                        time: '15:00',
+                        title: 'Walking Tour Part 2: Floating Flower Market, Herengracht "Golden Bend" & De 9 Straatjes',
+                        detail: 'Walk along the Singel canal past the Bloemenmarkt (floating flower market), turn onto Herengracht’s "Golden Bend" (Gouden Bocht) to view grand 17th-century double-width merchant mansions, and weave through the boutique-lined Nine Streets (De 9 Straatjes) crossing Herengracht, Keizersgracht, and Prinsengracht.',
+                        badge: 'UNESCO Canal Ring'
+                    },
+                    {
+                        time: '16:30',
+                        title: 'Jordaan Quarter, Anne Frank House Exterior & Westerkerk Spire',
+                        detail: 'Enter the Jordaan district along Prinsengracht to see the Anne Frank House exterior and Westerkerk (where Rembrandt is buried), looping north past the houseboats and historic spice warehouses of Brouwersgracht.',
+                        badge: 'Jordaan Loop'
+                    },
+                    {
+                        time: '19:00',
+                        title: 'Indonesian Rijsttafel Dinner & Amsterdam Light Festival Canal Walk',
+                        detail: 'Warm up over a multi-dish Indonesian dinner, then follow an evening walking route along Herengracht and Oosterdok to view the illuminated Amsterdam Light Festival art installations.',
+                        badge: 'Light Festival'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Ons’ Lieve Heer op Solder (Our Lord in the Attic)', detail: '17th-century canal house hiding a complete three-story clandestine Catholic church in the attic—ideal warm indoor alternative if rainy.' },
+                    { title: 'Oude Kerk & Oudeschans Warehouses', detail: 'Walk past Amsterdam’s oldest building (1306) and gilded canal warehouses near Nieuwmarkt.' },
+                    { title: 'Snack Swap — Patatje Oorlog', detail: 'Share a cone of thick Dutch fries topped with peanut satay sauce, mayo, and raw onions (naturally vegetarian) at Vlaams Friteshuis Vleminckx.' }
+                ],
+                culinary: {
+                    bakery: 'Van Stapele Koekmakerij (Heisteeg 4 — warm dark-chocolate cookies with molten white chocolate center) & Van Wonderen Stroopwafels (Kalverstraat) for fresh caramel waffles.',
+                    lunch: 'Gebroeders Niemeijer (Nieuwendijk 35 — French-Dutch artisan bakery serving crusty sourdough tartines, croissants & warm vegetarian mushroom-leek quiche).',
+                    dinner: 'Sampurna (Singel 498 — classic vegetarian Indonesian Rijsttafel for Riley + chicken satay/ayam dishes for Brian) or Roopram Roti (Surinamese masala chicken or potato-chickpea roti).'
+                }
+            },
+            {
+                dayId: 'day-dec-31',
+                shortLabel: 'Dec 31',
+                dayNum: 'Day 3',
+                date: 'Thursday, December 31, 2026 (New Year’s Eve)',
+                region: 'netherlands',
+                locationBadge: 'Amsterdam, Netherlands (Night 2 of 2)',
+                title: 'Rijksmuseum Masterpieces, Vondelpark, Spiegelkwartier & Magere Brug NYE',
+                summary: "Begin the year’s last day with Rembrandt and Vermeer, then follow the canals as the bridges light up. Amsterdam marks New Year’s Eve loudly, with fireworks and street-stall oliebollen.",
+                tip: "Fireworks can start well before midnight and go off close by. Keep your distance in crowds.",
+                timeline: [
+                    {
+                        time: '09:00',
+                        title: 'Rijksmuseum Timed Entry: Gallery of Honour, Night Watch & Cuypers Library',
+                        detail: 'Arrive at opening (pre-booked timed entry) to walk the Gallery of Honour: Rembrandt’s The Night Watch and The Jewish Bride, Vermeer’s The Milkmaid, Frans Hals’ portraits, the 17th-century dollhouses, and the soaring Neo-Gothic Cuypers Research Library.',
+                        badge: 'Timed Museum'
+                    },
+                    {
+                        time: '11:45',
+                        title: 'Museumplein & Van Gogh Museum / Moco Museum',
+                        detail: 'Step out onto Museumplein past the Concertgebouw; visit the Van Gogh Museum (pre-booked timed ticket for Sunflowers, Almond Blossom & The Bedroom) or browse contemporary/Banksy works next door at Moco Museum (note: museums close early ~17:00 on Dec 31).',
+                        badge: 'Museumplein'
+                    },
+                    {
+                        time: '13:30',
+                        title: 'Vondelpark Winter Avenues & Leidseplein Walk',
+                        detail: 'Stroll beneath the bare winter plane trees and bridges of Vondelpark, exiting via Leidseplein and the antique-filled lanes of the Spiegelkwartier.',
+                        badge: 'Vondelpark'
+                    },
+                    {
+                        time: '15:30',
+                        title: 'Munttoren, Rembrandtplein & Magere Brug (Skinny Bridge) at Dusk',
+                        detail: 'Walk past the 17th-century Munttoren (Mint Tower) and Rembrandtplein to the iconic white wooden double-drawbridge Magere Brug spanning the Amstel River as its 1,200 bulbs illuminate at dusk, passing the Hermitage/H’ART Museum and Blauwbrug.',
+                        badge: 'Golden Hour'
+                    },
+                    {
+                        time: '18:00',
+                        title: 'Early Festive NYE Dinner (Before 20:00 GVB Transit Shutdown)',
+                        detail: 'IMPORTANT: Amsterdam trams, buses, and metros halt around 20:00 on Dec 31. Dine early within walking distance of Centraal Station, then enjoy a peaceful midnight waterfront walk along Oosterdok and Prins Hendrikkade.',
+                        badge: '20:00 Transit Alert'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Museum Swap — Stedelijk Museum', detail: 'Right on Museumplein—Amsterdam’s premier modern and contemporary design museum (Mondrian, Malevich, Bauhaus).' },
+                    { title: 'Portuguese Synagogue (Esnoga)', detail: 'Tour the 1675 Sephardic synagogue with its original sand-covered wooden floors and brass chandeliers (check early NYE closing).' },
+                    { title: 'De Gooyer Windmill & Brouwerij ’t IJ', detail: 'Walk east to see Amsterdam’s tallest wooden windmill and sample local craft sodas or Belgian-style ales before 20:00.' }
+                ],
+                culinary: {
+                    bakery: 'Le Fournil de Sébastien (Olympiaplein 119) or Bakkerij Wolf (Wolvenstraat 22 — laminated brioche, sourdough loaves & cardamom buns) + street-stall Oliebollen & Appelflappen (vegetarian NYE doughnuts).',
+                    lunch: 'Bakers & Roasters (Eerste Jacob van Campenstraat 54 — free-range eggs, smashed avocado on sourdough & vegetarian brunch plates) or Maoz Vegetarian (fresh falafel & unlimited salad bar).',
+                    dinner: 'Spaghetteria (Jan Hanzenstraat or Van Woustraat — handmade fresh pasta with vegetarian truffle/cacio e pepe for Riley or slow-cooked chicken ragù for Brian) or Golden Temple (Utrechtsestraat — vegetarian global comfort food).'
+                }
+            },
+            {
+                dayId: 'day-jan-01',
+                shortLabel: 'Jan 1',
+                dayNum: 'Day 4',
+                date: 'Friday, January 1, 2027 (New Year’s Day)',
+                region: 'belgium',
+                locationBadge: 'Amsterdam → Antwerp → Ghent (Night 1 of 3)',
+                title: 'New Year’s Day Rail via Antwerp’s "Railway Cathedral" to Ghent’s Illuminated Quays',
+                summary: "Roll south into Flanders, pausing under the great dome of Antwerp’s station. Ghent greets you with three medieval towers and guild houses mirrored in the river Leie.",
+                tip: "See Graslei from the opposite bank after dark for the best reflections.",
+                timeline: [
+                    {
+                        time: '09:30',
+                        title: 'Morning Walk: Sint Nicolaaskerk, Zeedijk & Nieuwmarkt Waag',
+                        detail: 'Before checkout, take a crisp 45-minute loop from ibis Amsterdam Centre past the Basilica of Saint Nicholas, historic Zeedijk, and the 15th-century turreted De Waag gatehouse in Nieuwmarkt. Pick up picnic lunch items at Centraal.',
+                        badge: 'Morning Loop'
+                    },
+                    {
+                        time: '11:48',
+                        title: 'Confirmed Rail: Amsterdam Centraal → Schiphol → Antwerp → Ghent',
+                        detail: 'SPR 8243 departs 11:48 (Track 11a) → Schiphol (12:05–12:12, 7-min transfer to ECD 9536) → Antwerpen Centraal (13:23–13:35, 12-min transfer to IC 19720 — admire Antwerp’s soaring neo-Baroque "Railway Cathedral" iron-and-glass dome!) → arrive Gent St Pieters 14:32.',
+                        badge: 'Train'
+                    },
+                    {
+                        time: '14:45',
+                        title: 'Tram T1/T3 to Historic Center & Check-In at ibis Gent Centrum St Baafs',
+                        detail: 'Ride Tram T1 or T3 (~14 min) from Gent-Sint-Pieters to Limburgstraat 2, directly across from Saint Bavo’s Cathedral.',
+                        badge: 'Hotel Check-in'
+                    },
+                    {
+                        time: '15:45',
+                        title: 'Ghent Walking Tour: Korenmarkt, St. Nicholas’ Church & St. Michael’s Bridge',
+                        detail: 'Walk through Korenmarkt past the blue-gray Tournai limestone Scheldt Gothic St. Nicholas’ Church onto St. Michael’s Bridge (Sint-Michielsbrug) to capture Ghent’s iconic "Three Towers" alignment (St. Nicholas’, the Belfry, and Saint Bavo’s Cathedral).',
+                        badge: '3 Towers View'
+                    },
+                    {
+                        time: '17:00',
+                        title: 'Graslei & Korenlei Guildhalls, Vleeshuis & Lys River Illumination',
+                        detail: 'Stroll along Ghent’s medieval harbor quays (Graslei and Korenlei) as the ornate stepped-gable guildhalls and the 15th-century Great Butchers’ Hall (Groot Vleeshuis) glow across the water, finishing at a cozy bistro for dinner.',
+                        badge: 'Illuminated Quays'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Antwerp Cathedral & Grote Markt Mini-Detour (Optional)', detail: 'Because your NS/SNCB ticket allows flexible onward IC trains from Antwerp to Ghent on Jan 1, you can store packs in Antwerpen-Centraal lockers for 90 minutes to see Rubens’ altarpieces in the Cathedral of Our Lady and the Renaissance City Hall.' },
+                    { title: 'Jan van Eyck Square & Lieve Canal Walk', detail: 'Follow the quiet Lieve canal past the medieval Tolhuisje (Little Tollhouse) and Ghent’s oldest canal quay.' }
+                ],
+                culinary: {
+                    bakery: 'Confiserie Temmerman (Kraanlei 79 — traditional Ghent cuberdons / "neuzekes" raspberry-filled cone candies & speculoos biscuits) and Max (Goudenleeuwplein 3 — birthplace of the crispy Brussels waffle).',
+                    lunch: 'Travel Picnic Lunch: Pick up crusty cheese-and-herb baguettes, hummus wraps, or chicken-salad rolls at Amsterdam Centraal before 11:48 boarding.',
+                    dinner: 'Le Botaniste (Hoornstraat 13 — 100% organic plant-based apothecary bistro with saffron curry & pasta) or Brasserie Pakhuis (Schuurkenstraat 4 — classic Ghent chicken waterzooi for Brian + vegetarian seasonal tart/risotto for Riley).'
+                }
+            },
+            {
+                dayId: 'day-jan-02',
+                shortLabel: 'Jan 2',
+                dayNum: 'Day 5',
+                date: 'Saturday, January 2, 2027',
+                region: 'belgium',
+                locationBadge: 'Ghent, Belgium (Night 2 of 3)',
+                title: 'Gravensteen Fortress, Ghent Altarpiece, Belfry Climb & Patershol',
+                summary: "Ghent wears its history lightly: a moated castle in the middle of town, a world-famous altarpiece and lanes that fill with the smell of stew at dusk.",
+                tip: "Try a cuberdon, the cone-shaped raspberry sweet locals call a little nose.",
+                timeline: [
+                    {
+                        time: '09:30',
+                        title: 'Gravensteen (Castle of the Counts — Winter Wonder Castle)',
+                        detail: 'Tour the 12th-century moated stone fortress of the Counts of Flanders (festively decorated for Winter Wonder Castle through Jan 3). Walk the curtain walls, great keep, medieval armory, and panoramic battlements overlooking Ghent’s rooftops.',
+                        badge: 'Medieval Fortress'
+                    },
+                    {
+                        time: '11:30',
+                        title: 'Vrijdagmarkt Guild Square, Dulle Griet Cannon & Graffiti Street',
+                        detail: 'Stroll across Veerleplein and Groentenmarkt to Vrijdagmarkt (surrounded by historic guildhalls), inspect the massive 15th-century wrought-iron "Mad Meg" (Dulle Griet) bombard cannon, and walk through Werregarenstraat (Graffiti Street).',
+                        badge: 'Historic Squares'
+                    },
+                    {
+                        time: '14:00',
+                        title: 'Saint Bavo’s Cathedral: Jan van Eyck’s Ghent Altarpiece & Crypt',
+                        detail: 'Step across from your hotel into Sint-Baafskathedraal (pre-book timed entry) to view Jan and Hubert van Eyck’s 1432 masterpiece The Adoration of the Mystic Lamb in the Sacrament Chapel, plus Rubens’ Saint Bavo Enters the Convent and the Romanesque crypt.',
+                        badge: 'Van Eyck Masterpiece'
+                    },
+                    {
+                        time: '15:30',
+                        title: 'Ghent Belfry (Belfort) & Cloth Hall Ascent (UNESCO)',
+                        detail: 'Climb/ride the elevator up the 91-meter 14th-century Ghent Belfry (symbol of medieval civic independence) to see the stone dragon weathervane, carillon bells, and 360-degree views across Flanders.',
+                        badge: 'UNESCO Belfry'
+                    },
+                    {
+                        time: '17:00',
+                        title: 'Patershol Cobblestone Quarter & Castle of Gerald the Devil',
+                        detail: 'Wander the intimate medieval lanes of Patershol (former weavers’ quarter) and admire the 13th-century Gothic Geeraard de Duivelsteen before settling in for dinner.',
+                        badge: 'Patershol Walk'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Tierenteyn-Verlent Mustard Shop (Groentenmarkt 3)', detail: 'Step inside this 18th-century apothecary-style shop to watch fiery Flemish mustard scooped from wooden barrels into ceramic crocks.' },
+                    { title: 'Covered Boat Tour on the Leie & Lieve Canals', detail: 'Swap 45 minutes of walking for a heated/covered glass-top canal boat departing from Graslei/Korenlei for water-level views of Gravensteen.' },
+                    { title: 'STAM (Ghent City Museum) or MSK Fine Arts Museum', detail: 'Visit STAM in 14th-century Bijloke Abbey (with its giant walk-on aerial floor map of Ghent) or MSK for Flemish Masters.' }
+                ],
+                culinary: {
+                    bakery: 'Himschoot (Groentenmarkt 1 — Ghent’s oldest bakery since 1880, famous for mastellen cinnamon-sugar buns and crusty Flemish sourdough) & Julie’s House (Kraanlei 13 — artisanal layer cakes & croissants).',
+                    lunch: 'Frituur Tartaar (Heilige-Geeststraat 3 — authentic double-fried Belgian frites cooked in 100% vegetable oil with vegetarian sauces & veggie burgers).',
+                    dinner: '’t Klokhuys (Corduwaniersstraat 65 in Patershol — traditional Flemish Gentse waterzooi made with chicken for Brian + vegetarian mushroom/cheese croquettes or stew for Riley) or Greenway Ghent (Nederkouter 42).'
+                }
+            },
+            {
+                dayId: 'day-jan-03',
+                shortLabel: 'Jan 3',
+                dayNum: 'Day 6',
+                date: 'Sunday, January 3, 2027',
+                region: 'belgium',
+                locationBadge: 'Bruges Day Trip from Ghent (Night 3 of 3)',
+                title: 'Fairytale Bruges Day Trip: Begijnhof, Michelangelo’s Madonna, Burg & Belfry',
+                summary: "Bruges is the storybook chapter: swans on the Minnewater, whitewashed almshouses and bells rolling across the rooftops. Go early and wander slowly.",
+                tip: "When the main squares get busy, slip one street away along the Groenerei.",
+                timeline: [
+                    {
+                        time: '09:00',
+                        title: 'Tram to Gent-Sint-Pieters & Unreserved SNCB InterCity Train to Bruges (25 Min)',
+                        detail: 'Ride Tram T1/T3 to Gent-Sint-Pieters and hop on any direct SNCB IC train toward Oostende/Blankenberge (runs 3–4x/hour; ~25 min) to Brugge station.',
+                        badge: '25-Min Rail'
+                    },
+                    {
+                        time: '09:45',
+                        title: 'South Bruges Walking Tour: Minnewater (Lake of Love) & Princely Begijnhof',
+                        detail: 'Enter old Bruges across the Minnewater bridge past the historic Sashuis lockhouse and Poertoren gunpowder tower into the peaceful, whitewashed 13th-century Begijnhof (Princely Beguinage Ten Wijngaarde).',
+                        badge: 'UNESCO Begijnhof'
+                    },
+                    {
+                        time: '10:45',
+                        title: 'Sint-Janshospitaal (Memling Museum) & Church of Our Lady (Michelangelo)',
+                        detail: 'Walk through Walplein and narrow Stoofstraat to Old St. John’s Hospital (Sint-Janshospitaal, one of Europe’s oldest surviving hospital buildings, housing Hans Memling’s St. Ursula Shrine) and the Church of Our Lady (Onze-Lieve-Vrouwekerk) to view Michelangelo’s white marble Madonna and Child and its 115-meter brick spire.',
+                        badge: 'Michelangelo & Memling'
+                    },
+                    {
+                        time: '12:30',
+                        title: 'Bonifacius Bridge, Rozenhoedkaai Canal Bend & Artisan Lunch',
+                        detail: 'Cross the storybook Bonifacius Bridge behind Gruuthuse Palace and pause at Rozenhoedkaai (Quay of the Rosary) for Bruges’ most famous canal reflection view before breaking for lunch.',
+                        badge: 'Rozenhoedkaai'
+                    },
+                    {
+                        time: '14:00',
+                        title: 'Burg Square: Basilica of the Holy Blood & Gothic Stadhuis',
+                        detail: 'Step into Burg Square to visit the Basilica of the Holy Blood (Heilig-Bloedbasiliek — serene 12th-century Romanesque lower chapel and richly gilded Neo-Gothic upper chapel) and admire the ornate 1376 Gothic City Hall (Stadhuis).',
+                        badge: 'Burg Square'
+                    },
+                    {
+                        time: '15:15',
+                        title: 'Markt Square Stepped Guildhalls & Belfry of Bruges (366 Steps)',
+                        detail: 'Walk through the Blind Donkey alley (Blinde-Ezelstraat) into Markt Square, ringed by colorful stepped-gable guildhalls, and ascend the 83-meter Belfry of Bruges (366 spiral steps) to see the medieval treasury, 47-bell carillon, and panoramic rooftops.',
+                        badge: 'Markt & Belfry'
+                    },
+                    {
+                        time: '17:00',
+                        title: 'Twilight Canal Loop (Groenerei & Spiegelrei) → IC Train Back to Ghent',
+                        detail: 'Stroll along the quiet tree-lined Groenerei and Spiegelrei canals past Jan van Eyck Square as streetlamps reflect in the water, then walk back to Brugge station for the ~25-min IC train to Ghent and final packing for Germany.',
+                        badge: 'Evening Return'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Groeningemuseum (Flemish Primitives Swap)', detail: 'Located right beside Bonifacius Bridge—swap the Belfry climb for Jan van Eyck’s Virgin and Child with Canon van der Paele and Hieronymus Bosch.' },
+                    { title: 'Choco-Story or Historium Bruges', detail: 'Warm up inside Choco-Story (chocolate-making demo & tastings) or Historium on Markt Square (immersive 15th-century Bruges VR/audio experience).' },
+                    { title: 'Bruges Canal Boat Cruise (30 Min)', detail: 'Hop onto an open-air (blankets provided) or covered canal boat from Huidenvettersplein for low-angle bridge views.' }
+                ],
+                culinary: {
+                    bakery: 'In Bruges: Aux Merveilleux de Fred (Eiermarkt 11 — whipped meringue pastries), Chez Albert (Breidelstraat 16 — warm caramelized pearl-sugar Liège waffles), & Dumon Chocolatier. In Ghent: Pain Perdu & Joost Arijs.',
+                    lunch: 'Sanseveria Bagelsalon (Predikherenstraat 11, Bruges — cozy vintage salon serving toasted vegetarian bagel melts & homemade soups) or Books & Brunch (Garenmarkt 30, Bruges).',
+                    dinner: 'Back in Ghent: De Appelier (Citadellaan 47 — beloved vegetarian institution) or De Graslei (Graslei 7 — canal-view dining with roast chicken for Brian & vegetarian pasta/salads for Riley).'
+                }
+            },
+            {
+                dayId: 'day-jan-04',
+                shortLabel: 'Jan 4',
+                dayNum: 'Day 7',
+                date: 'Monday, January 4, 2027',
+                region: 'germany',
+                locationBadge: 'Ghent → Brussels → Cologne, Germany (1 Night)',
+                title: 'ICE 15 to Cologne, Kölner Dom Tower Climb, Museum Ludwig & Rhine Altstadt',
+                summary: "Step out of Cologne station and the cathedral is simply there, enormous and dark against the winter sky. Spend the afternoon between Gothic stone, the Rhine and a warm brewery hall.",
+                tip: "In a brewhouse, fresh Kölsch keeps arriving until you put a coaster on your glass.",
+                timeline: [
+                    {
+                        time: '09:26',
+                        title: 'Confirmed Rail: Gent St Pieters → Bruxelles Midi → Köln Hbf',
+                        detail: 'Depart Ghent at 09:26 → connect at Bruxelles Midi onto ICE 15 (10:25–12:15, Coach 24, Seats 103 & 104) into Köln Hauptbahnhof.',
+                        badge: 'ICE 15 • Arr 12:15'
+                    },
+                    {
+                        time: '12:30',
+                        title: 'Check-In at Mondial Am Dom MGallery & Kölner Dom Interior Tour',
+                        detail: 'Walk ~300m from Köln Hbf to Kurt-Hackenberg-Platz 1, then enter UNESCO-listed Cologne Cathedral (10:00–17:45): see the golden 12th-century Shrine of the Three Kings, 14th-century carved oak choir stalls, the 10th-century Gero Cross, and Gerhard Richter’s 11,263-pixel stained-glass window.',
+                        badge: 'Hotel Check-in'
+                    },
+                    {
+                        time: '14:30',
+                        title: 'Cologne Cathedral South Tower Ascent (Closes 16:00) or Museum Ludwig',
+                        detail: 'Climb the 533 spiral steps of the South Tower (last entry ~15:30; closes 16:00 in Jan) past the 24-ton St. Peter’s Bell for sweeping Rhine views—or explore Museum Ludwig right next door (one of Europe’s top collections of Picasso, Pop Art & German Expressionism).',
+                        badge: 'Tower / Museum'
+                    },
+                    {
+                        time: '16:00',
+                        title: 'Hohenzollern Bridge Love Locks & Sunset Rhine Skyline View',
+                        detail: 'Walk across the pedestrian walkway of the Hohenzollern Railway Bridge (lined with thousands of padlocks) to the Deutz riverbank for the classic postcard panorama of Kölner Dom’s twin 157-meter spires reflected in the Rhine.',
+                        badge: 'Rhine Sunset'
+                    },
+                    {
+                        time: '17:15',
+                        title: 'Rhenish Altstadt Walking Loop: Great St. Martin, Fischmarkt & Alter Markt',
+                        detail: 'Loop back across Deutzer Brücke through Cologne’s Old Town: pass the 12th-century Romanesque Great St. Martin Church, the pastel gabled houses of Fischmarkt, the Historic Town Hall (Rathaus), and Alter Markt before a traditional Brauhaus dinner.',
+                        badge: 'Altstadt Loop'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'KölnTriangle Panorama Platform (Deutz)', detail: 'Right at the east end of Hohenzollern Bridge—take the fast elevator to the 29th-floor glass observation deck (~€5) for effortless 360° sunset photos without climbing 533 stairs.' },
+                    { title: 'Roman-Germanic Museum Interim / Praetorium', detail: 'Explore Cologne’s ancient Roman governor’s palace ruins beneath the Cathedral quarter.' },
+                    { title: 'Snack Swap — Halve Hahn', detail: 'Order Cologne’s famous "Half Rooster" at a Brauhaus—which is actually a thick slice of aged Gouda cheese, mustard, onions, and pickles on a rye roll (100% vegetarian!).' }
+                ],
+                culinary: {
+                    bakery: 'Merzenich Bäckereien (Wallrafplatz / Cathedral square — classic Rhenish Laugenbrezeln soft pretzels, Berliner jam doughnuts & Streuselkuchen) and Café Riese (Schildergasse 103 — historic 1901 Viennese-style pastry & strudel café).',
+                    lunch: 'Sattgrün (Ludwigstraße 11 — steps from Kölner Dom, abundant 100% plant-based hot & cold buffet of curries, grains & roasted vegetables).',
+                    dinner: 'Gilden im Zims (Heumarkt 77 — atmospheric historic Brauhaus offering traditional vegetarian Käsespätzle cheese noodles & Reibekuchen potato pancakes with applesauce, plus grilled chicken breast for Brian) or Well Being (Brabanter Str. 9 — 100% plant-based Vietnamese).'
+                }
+            },
+            {
+                dayId: 'day-jan-05',
+                shortLabel: 'Jan 5',
+                dayNum: 'Day 8',
+                date: 'Tuesday, January 5, 2027',
+                region: 'switzerland',
+                locationBadge: 'Cologne → Basel → Lucerne, Switzerland (Night 1 of 2)',
+                title: 'Scenic Rhine Gorge Rail to Lucerne, Wooden Bridges, Musegg Wall & Lion Monument',
+                summary: "This is one of the great rail days, with castles above the Rhine in the morning and Lucerne’s painted wooden bridge by afternoon.",
+                tip: "Look up inside the Chapel Bridge to see the painted panels in the rafters.",
+                timeline: [
+                    {
+                        time: '08:55',
+                        title: 'Confirmed Rail: Köln Hbf → Rhine Gorge → Basel SBB → Luzern',
+                        detail: 'ICE 103 departs 08:55 (Coach 6, Seats 123 & 124) along the UNESCO Upper Middle Rhine Valley (watch the left window between Koblenz & Bingen for Marksburg, Rheinfels, Katz & Maus castles and the Lorelei rock!) to Basel SBB (12:47–13:04), connecting onto IC/Train 675 (Coach 4, Window Seats 45 & 46) into Luzern at 14:05.',
+                        badge: 'Train'
+                    },
+                    {
+                        time: '14:15',
+                        title: 'Check-In at Waldstaetterhof Swiss Quality Hotel (~100m Walk)',
+                        detail: 'Walk 2–3 minutes south of Luzern station to Zentralstrasse 4 and pick up your Lucerne Visitor Card.',
+                        badge: 'Hotel Check-in'
+                    },
+                    {
+                        time: '14:45',
+                        title: 'Lucerne Old Town Walking Tour Part 1: Chapel Bridge, Jesuit Church & Spreuer Bridge',
+                        detail: 'Cross the 14th-century wooden Chapel Bridge (Kapellbrücke) and octagonal Water Tower (Wasserturm), step inside Switzerland’s first large Baroque church (Jesuitenkirche) to see its pink-and-white stucco vaults, and continue west along the Reuss River to the 1408 Spreuer Bridge (Spreuerbrücke) with its 17th-century Dance of Death gable paintings and Nölliturm tower.',
+                        badge: 'Historic Bridges'
+                    },
+                    {
+                        time: '16:00',
+                        title: 'Lucerne Walking Tour Part 2: Musegg Wall Ramparts & Frescoed Old Town Squares',
+                        detail: 'Walk uphill along the medieval Musegg Wall (Museggmauer) past its nine fortified towers (Zytturm astronomical clock & Männliturm), then descend through Weinmarkt, Hirschenplatz, and Kornmarkt to admire painted Renaissance house facades.',
+                        badge: 'Medieval Ramparts'
+                    },
+                    {
+                        time: '17:00',
+                        title: 'Lion Monument (Löwendenkmal) & Lake Lucerne Promenade',
+                        detail: 'Visit Bertel Thorvaldsen’s poignant rock-carved Lion Monument reflected in its sandstone grotto pool, looping back along Schweizerhofquai and the KKL waterfront before a cozy Swiss fondue dinner.',
+                        badge: 'Lion Monument'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Rosengart Collection (5 Min from Station)', detail: 'Intimate, stellar gallery near the station housing late Picassos, over 125 works by Paul Klee, Cézanne, and Monet (closes 17:00 in winter).' },
+                    { title: 'Glacier Garden (Gletschergarten — Right Beside Lion Monument)', detail: 'Explore Ice Age glacial potholes, an Alpine museum, and the 1896 Alhambra Mirror Maze if arriving before 17:00.' },
+                    { title: 'Lake Lucerne Paddle Steamer Dusk Cruise', detail: 'Use your SBB app or pier ticket window for a short 1-hour round-trip cruise on Lake Lucerne from heated panoramic salons.' }
+                ],
+                culinary: {
+                    bakery: 'Confiserie Bachmann (Schwanenplatz 7 — Swiss chocolate pralines, flaky butter Gipfeli croissants & Luxemburgerli macarons) and Beck Macchi (Hertensteinstrasse 34 — traditional Swiss Birnbrot pear bread & Zopf braided Sunday loaf).',
+                    lunch: 'Tibits inside Luzern Bahnhof (1st floor — pay-by-weight gourmet vegetarian buffet) or fresh pretzel sandwiches packed from Köln Hbf.',
+                    dinner: 'Wirtshaus Taube (Burgerstrasse 3 — classic Swiss Gruyère-Emmental cheese fondue and wild-mushroom potato rösti, naturally vegetarian) or Zunfthausrestaurant Pfistern (Kornmarkt 4 — riverside guildhall offering cheese fondue & free-range Swiss chicken).'
+                }
+            },
+            {
+                dayId: 'day-jan-06',
+                shortLabel: 'Jan 6',
+                dayNum: 'Day 9',
+                date: 'Wednesday, January 6, 2027',
+                region: 'switzerland',
+                locationBadge: 'Bellinzona Day Trip from Lucerne (Night 2 of 2)',
+                title: 'Gotthard Base Tunnel to Bellinzona’s Three UNESCO Castles & Ticino Old Town',
+                summary: "Dive under the Alps and surface where signs, menus and greetings turn Italian. Bellinzona’s three castles guard the valley much as they have for centuries.",
+                tip: "Greet shopkeepers with a cheerful buongiorno, and check castle hours before climbing.",
+                timeline: [
+                    {
+                        time: '09:18',
+                        title: 'Confirmed SBB Train: Luzern → Gotthard Base Tunnel → Bellinzona (IR 2315)',
+                        detail: 'Depart Luzern at 09:18 past Lake Lucerne and Lake Uri, plunging through the 57-km Gotthard Base Tunnel into sunny, Italian-speaking Bellinzona at 12:00.',
+                        badge: 'Train'
+                    },
+                    {
+                        time: '12:15',
+                        title: 'Castelgrande Fortress & Murata Walls (Open Year-Round 10:30–16:00)',
+                        detail: 'Walk from the station to Piazza del Sole and ride the rock-cut elevator straight up into UNESCO-listed Castelgrande: walk the crenellated curtain walls, climb Torre Bianca & Torre Nera for Alpine valley views, and tour the archaeological museum.',
+                        badge: 'UNESCO Castle'
+                    },
+                    {
+                        time: '13:30',
+                        title: 'Ticinese Risotto & Polenta Lunch in Piazza Nosetto / Castelgrande',
+                        detail: 'Enjoy an Italian-Swiss lunch of handmade porcini risotto, gnocchi, or wood-fired polenta with melted Alpine cheese.',
+                        badge: 'Ticino Lunch'
+                    },
+                    {
+                        time: '14:45',
+                        title: 'Hillside Fortress Walk: Castello di Montebello & Sasso Corbaro Viewpoint',
+                        detail: 'Climb the stone stairway from Piazza Collegiata up to Castello di Montebello (crossing its drawbridges to view the 13th-century inner keep and courtyard) and continue up the panoramic footpath toward Castello di Sasso Corbaro for bird’s-eye views of all three fortresses.',
+                        badge: 'Fortress Trail'
+                    },
+                    {
+                        time: '16:00',
+                        title: 'Bellinzona Historic Center Loop: Collegiata Church, Piazza Nosetto & Teatro Sociale',
+                        detail: 'Descend into the Old Town to admire the rose-window Renaissance facade of Collegiata dei Santi Pietro e Stefano, the arcaded palazzi of Piazza Nosetto, and the 1847 Neo-Classical Teatro Sociale before grabbing cornetti for the train.',
+                        badge: 'Old Town Loop'
+                    },
+                    {
+                        time: '17:17',
+                        title: 'Confirmed SBB Return: Bellinzona → Arth-Goldau (4-Min Transfer) → Luzern',
+                        detail: 'IC 886 departs 17:17 → Arth-Goldau (18:11–18:15; stand by the doors for the crisp 4-minute cross-platform transfer to IR 2332) → arrive Luzern 18:41.',
+                        badge: '4-Min Transfer'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Lugano Lakefront Side-Hop (20 Min South by Train)', detail: 'If you finish Castelgrande by 13:30 and prefer lakeside promenades over steep hillside trails, hop 15–20 min south on the TILO/IC train to Lugano for Parco Ciani, Piazza della Riforma, and Bernardino Luini’s Renaissance frescoes at Santa Maria degli Angioli before catching the 17:17 return via Bellinzona/Arth-Goldau.' },
+                    { title: 'Swiss Museum of Transport (Verkehrshaus) in Lucerne', detail: 'If Alpine weather is wet/foggy, swap for Switzerland’s top museum in Lucerne (historic locomotives, cable cars, aviation & Swiss Chocolate Adventure).' }
+                ],
+                culinary: {
+                    bakery: 'Pasticceria Marcior (Viale Stazione 17, Bellinzona — Italian-Swiss cornetti, sfogliatelle, amaretti & chestnut Panettone) and Panetteria Poncini (Via Teatro 8 — traditional Ticinese Pane Valle Maggia rustic rye-wheat bread).',
+                    lunch: 'In Bellinzona: Grotto San Michele (at Castelgrande) or Ristorante Unione / Piazza Nosetto trattorias (handmade vegetarian porcini risotto, gnocchi al pomodoro & polenta with local alpine cheese).',
+                    dinner: 'In Lucerne: Karls Kraut (St. Karliquai 7 — cozy riverside plant-based bistro) or La Cucina (Pilatusstrasse 15 — wood-fired Neapolitan vegetarian & chicken pizzas).'
+                }
+            },
+            {
+                dayId: 'day-jan-07',
+                shortLabel: 'Jan 7',
+                dayNum: 'Day 10',
+                date: 'Thursday, January 7, 2027',
+                region: 'uk',
+                locationBadge: 'Lucerne → Zürich (ZRH) → London, UK (Night 1 of 2)',
+                title: 'Morning Lake Walk, Flight to London & Royal Westminster to Trafalgar Dusk Walk',
+                summary: "Swiss lake at breakfast, Big Ben by dusk. Your first London walk strings together the grand landmarks as their lights come on.",
+                tip: "Look right before crossing, and stand on the right on Tube escalators.",
+                timeline: [
+                    {
+                        time: '07:45',
+                        title: 'Early Morning Walk: Lake Lucerne Promenade & Hofkirche St. Leodegar',
+                        detail: 'Before checkout, take a brisk 35-minute lakeside stroll along Schweizerhofquai to the twin-spired Renaissance Hofkirche St. Leodegar as dawn breaks over the Alps.',
+                        badge: 'Lake Dawn'
+                    },
+                    {
+                        time: '09:09',
+                        title: 'Confirmed SBB Train: Luzern → Zürich HB → Zürich Flughafen (ZRH)',
+                        detail: 'IR 2616 departs 09:09 → Zürich HB (09:51–10:08) → IR 3263 arrives Zürich Flughafen 10:21.',
+                        badge: 'Train'
+                    },
+                    {
+                        time: '12:45',
+                        title: 'Confirmed Flight: British Airways BA713 Zürich → London Heathrow',
+                        detail: 'Nonstop flight BA713, landing at LHR at 13:40 GMT.',
+                        badge: 'BA713'
+                    },
+                    {
+                        time: '14:25',
+                        title: 'Heathrow Express / Elizabeth Line to Mercure London Paddington',
+                        detail: 'Ride Heathrow Express (15 min) or Elizabeth Line (~28 min) directly into Paddington and walk 1–2 min to 144 Praed Street.',
+                        badge: 'Hotel Check-in'
+                    },
+                    {
+                        time: '16:00',
+                        title: 'Royal Westminster Walking Tour: Big Ben, Parliament Square & Westminster Abbey',
+                        detail: 'Tap contactless onto the Circle/District Line to Westminster Station—emerge directly beneath illuminated Big Ben (Elizabeth Tower) and the Neo-Gothic Houses of Parliament, walk across Parliament Square past Churchill & Gandhi statues, and circle the Gothic towers of Westminster Abbey.',
+                        badge: 'Royal Westminster'
+                    },
+                    {
+                        time: '17:15',
+                        title: 'Whitehall, Horse Guards Parade, Trafalgar Square & Covent Garden Piazza',
+                        detail: 'Walk north up Whitehall past Downing Street and Horse Guards Parade to Nelson’s Column in Trafalgar Square (pop into the free National Gallery if open, or continue through Leicester Square to Covent Garden’s lantern-lit piazza) before dinner.',
+                        badge: 'West End Walk'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'The National Gallery (Trafalgar Square — Free Entry)', detail: 'If arriving at Trafalgar Square by 16:45 (open until 18:00 Thu; 21:00 Fri), step inside for Van Gogh’s Sunflowers, Turner’s Fighting Temeraire, and Da Vinci.' },
+                    { title: 'Kensington Gardens & Albert Memorial Loop', detail: 'Prefer a quieter first evening? Walk 10 minutes south from Mercure Paddington through Kensington Gardens past the Italian Water Gardens and gilded Albert Memorial.' }
+                ],
+                culinary: {
+                    bakery: 'Gail’s Bakery (Paddington / Seymour Place — warm cinnamon buns, seeded sourdough, feta & spinach rolls) and Crosstown Doughnuts (Paddington / Soho — sourdough doughnuts).',
+                    lunch: 'Zürich Airport (ZRH) Airside: Sprüngli or Pret A Manger (vegetarian flatbreads & roasted chicken-avocado baguettes before BA713).',
+                    dinner: 'Dishoom Kensington (4 Derry St) or Dishoom Carnaby (22 Kingly St — legendary vegetarian House Black Daal, Paneer Tikka & Chicken Ruby) or Mildreds Soho (Lexington St — 100% vegetarian).'
+                }
+            },
+            {
+                dayId: 'day-jan-08',
+                shortLabel: 'Jan 8',
+                dayNum: 'Day 11',
+                date: 'Friday, January 8, 2027',
+                region: 'uk',
+                locationBadge: 'London, United Kingdom (Night 2 of 2)',
+                title: 'Tower of London, South Bank, Borough Market, St. Paul’s & British Museum',
+                summary: "Your big London day follows the Thames from a Norman fortress to Wren’s dome, with a market lunch in between and the treasures of the British Museum to finish.",
+                tip: "Wear your most comfortable shoes and choose your must-sees. You can’t do every gallery.",
+                timeline: [
+                    {
+                        time: '09:00',
+                        title: 'Tower of London Opening Entry: Crown Jewels, White Tower & Yeoman Warder Tour',
+                        detail: 'Arrive at 09:00 opening (pre-booked timed ticket) and head straight to the Jewel House to view the Imperial State Crown before lines build. Join a free Yeoman Warder ("Beefeater") tour, explore William the Conqueror’s 1078 White Tower armory, and walk the medieval battlements.',
+                        badge: 'Royal Fortress'
+                    },
+                    {
+                        time: '11:30',
+                        title: 'Tower Bridge Crossing & South Bank Queen’s Walk to Borough Market',
+                        detail: 'Walk outside to photograph Tower Bridge, cross to the south bank, and follow the Thames Queen’s Walk past City Hall, HMS Belfast, and Victorian Hay’s Galleria straight into historic Borough Market.',
+                        badge: 'Thames Walk'
+                    },
+                    {
+                        time: '12:30',
+                        title: 'Borough Market Artisan Food Crawl & Lunch',
+                        detail: 'Weave beneath the Victorian green-iron market halls sampling artisan cheeses, baked goods, and street food for lunch.',
+                        badge: 'Borough Market'
+                    },
+                    {
+                        time: '14:00',
+                        title: 'Millennium Bridge Crossing & St. Paul’s Cathedral Interior / Dome',
+                        detail: 'Walk past Southwark Cathedral and Shakespeare’s Globe onto the pedestrian Millennium Bridge for the framed view of Sir Christopher Wren’s St. Paul’s Cathedral. Step inside to admire the Baroque nave, Whispering Gallery, and Stone/Golden Gallery panoramas.',
+                        badge: 'Wren’s Dome'
+                    },
+                    {
+                        time: '16:45',
+                        title: 'The British Museum (Friday Late Opening until 20:30): Rosetta Stone & Parthenon',
+                        detail: 'Take the Central Line from St. Paul’s to Tottenham Court Road and enter the Great Court of the British Museum (free timed-entry ticket; open late Friday evenings until 20:30!): see the Rosetta Stone, Parthenon Sculptures, Assyrian Lion Hunt reliefs, Egyptian mummies, and the Enlightenment Gallery.',
+                        badge: 'Friday Late Hours'
+                    },
+                    {
+                        time: '19:30',
+                        title: 'Bloomsbury Georgian Squares & Soho / Covent Garden Farewell Dinner',
+                        detail: 'Stroll through Russell Square and Bloomsbury’s Georgian terraces into Soho or Covent Garden for your final celebratory London dinner.',
+                        badge: 'Farewell Dinner'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Tate Modern (Bankside — Free Entry, Open Until 22:00 Fri)', detail: 'Directly at the south end of Millennium Bridge—explore the colossal Turbine Hall and 10th-floor Blavatnik Building viewing terrace.' },
+                    { title: 'Sky Garden or Horizon 22 Free Skyscraper View', detail: 'Pre-book free timed tickets near Tower of London / Monument for 360-degree glass-atrium views over the Thames.' },
+                    { title: 'Sir John Soane’s Museum or Churchill War Rooms', detail: 'Swap St. Paul’s interior or the British Museum for Sir John Soane’s candlelit townhouse in Lincoln’s Inn Fields (free) or the underground WWII Cabinet War Rooms.' }
+                ],
+                culinary: {
+                    bakery: 'Bread Ahead Bakery (Borough Market — famous vanilla custard & seasonal jam-filled doughnuts, olive ciabatta & sourdough) and Monmouth Coffee (Park Street — single-origin espresso & pastries).',
+                    lunch: 'Borough Market: Kappacasein Dairy (melted Montgomery cheddar & leek toasted sourdough sandwich — vegetarian), Horn OK Please (vegetarian dosa & chaat), or Gourmet Goat / Gujarati Rasoi (chicken or vegetarian wraps).',
+                    dinner: 'Bubala Soho (15 Poland St — acclaimed 100% vegetarian Middle Eastern sharing feast) or Honest Burgers / Nando’s (peri-peri chicken for Brian + plant-based burger for Riley).'
+                }
+            },
+            {
+                dayId: 'day-jan-09',
+                shortLabel: 'Jan 9',
+                dayNum: 'Day 12',
+                date: 'Saturday, January 9, 2027',
+                region: 'uk',
+                locationBadge: 'London (LHR) → Reykjavík (KEF) → Boston (BOS)',
+                title: 'Little Venice Canal Walking Loop & Transatlantic Return to Boston',
+                summary: "Save one quiet morning for Little Venice, where painted narrowboats rest a few minutes from Paddington. It is a gentle goodbye before the journey home.",
+                tip: "Leave a generous margin for the airport and check your terminal before you set off.",
+                timeline: [
+                    {
+                        time: '08:00',
+                        title: 'Morning Walking Loop: Little Venice, Browning’s Pool & Regent’s Canal',
+                        detail: 'Step out behind Paddington Station along Paddington Basin to Little Venice—stroll past colorful painted narrowboats at Browning’s Pool, Rembrandt Gardens, and tree-lined Blomfield Road before returning to check out.',
+                        badge: 'Canal Loop'
+                    },
+                    {
+                        time: '09:30',
+                        title: 'Heathrow Express (15 min) or Elizabeth Line (~28 min) to LHR',
+                        detail: 'Walk 1–2 minutes from Mercure London Paddington onto the direct airport train to Heathrow Terminal 2 (Brian) / Terminal 5 (Riley).',
+                        badge: 'Direct to LHR'
+                    },
+                    {
+                        time: '12:15',
+                        title: 'Confirmed Return: Icelandair FI451 & FI631 LHR → KEF → Boston (BOS)',
+                        detail: 'Depart LHR 12:15 on FI451 → KEF (15:30–17:00) → FI631 lands Boston Logan (BOS) at 17:50 EST. Safe travels to Riley heading onward to Spain for MIT IAP!',
+                        badge: 'Arrives 17:50 BOS'
+                    }
+                ],
+                addOrSwap: [
+                    { title: 'Paddington Bear Bronze Statue & Shop at Paddington Station', detail: 'Snap a farewell photo with the bronze Paddington Bear statue under the clock on Platform 1 before boarding the Heathrow Express.' },
+                    { title: 'Kensington Gardens Italian Water Gardens Loop', detail: 'If awake early at 07:30, walk 10 minutes south from Mercure Paddington to the ornate 1860s Victorian fountains at the northern edge of Kensington Gardens.' }
+                ],
+                culinary: {
+                    bakery: 'Paddington Station Artisan Pastries (warm English scones with clotted cream & jam or fresh croissants before boarding).',
+                    lunch: 'Heathrow Terminal 2 Airside: Leon (naturally fast Mediterranean chicken & vegetarian superfood boxes) or Pret A Manger (vegetarian avocado-cheddar baguettes & hot soup) before your 12:15 flight.',
+                    dinner: 'In-Transit / Keflavík Connection (KEF): Nordic skyr bowls, vegetarian flatbreads, or soup during the 15:30–17:00 layover before landing at Boston Logan (BOS) at 17:50 EST.'
+                }
+            }
+        ];
+
+        // =====================================================================
+        // 3. CITY-BY-CITY CULINARY DIRECTORY (BREADS/PASTRIES + LUNCH/DINNER)
+        // =====================================================================
+        const diningDirectory = [
+            {
+                city: 'Amsterdam',
+                country: 'Netherlands',
+                bakeryHighlight: 'Gebroeders Niemeijer (Nieuwendijk 35), Van Stapele Koekmakerij (Heisteeg 4), Van Wonderen Stroopwafels, & NYE street-stall Oliebollen.',
+                lunches: [
+                    { name: 'Gebroeders Niemeijer (Nieuwendijk 35)', detail: 'French-Dutch artisan bakery serving crusty sourdough tartines, croissants & warm vegetarian mushroom-leek quiche.' },
+                    { name: 'Bakers & Roasters / Maoz Vegetarian', detail: 'Artisan sourdough brunch plates, free-range eggs, or fresh falafel with unlimited salad bar.' }
+                ],
+                dinners: [
+                    { name: 'Sampurna (Singel 498)', detail: 'Classic Indonesian Rijsttafel with dedicated vegetarian menu for Riley + chicken satay/ayam for Brian.' },
+                    { name: 'Spaghetteria / Golden Temple', detail: 'Handmade fresh pasta (vegetarian truffle/cacio e pepe or chicken ragù) or vegetarian global comfort food.' }
+                ]
+            },
+            {
+                city: 'Ghent & Bruges',
+                country: 'Belgium',
+                bakeryHighlight: 'Himschoot (Groentenmarkt 1 — mastellen cinnamon buns & crusty loaves), Julie’s House, Max (Brussels waffles), & Confiserie Temmerman (cuberdons).',
+                lunches: [
+                    { name: 'Frituur Tartaar (Heilige-Geeststraat 3, Ghent)', detail: 'Authentic double-fried Belgian frites cooked in 100% vegetable oil with vegetarian sauces & veggie burgers.' },
+                    { name: 'Sanseveria (Bruges) / Boon (Ghent)', detail: 'Vintage salon serving vegetarian bagel melts & soups in Bruges, or hearty vegetarian bowls in Ghent.' }
+                ],
+                dinners: [
+                    { name: 'Le Botaniste (Hoornstraat 13, Ghent)', detail: '100% organic, plant-based apothecary bistro with saffron curry, pasta & natural wines.' },
+                    { name: '’t Klokhuys / Brasserie Pakhuis (Ghent)', detail: 'Traditional Flemish Gentse waterzooi (chicken version for Brian + vegetarian croquettes/stew for Riley).' }
+                ]
+            },
+            {
+                city: 'Cologne',
+                country: 'Germany',
+                bakeryHighlight: 'Merzenich Bäckereien (Wallrafplatz — warm Laugenbrezeln pretzels & Streuselkuchen) & Café Riese (Schildergasse 103 — historic strudel & pastries).',
+                lunches: [
+                    { name: 'Sattgrün (Ludwigstraße 11)', detail: 'Right beside Cologne Cathedral; abundant 100% plant-based hot & cold buffet of curries, grains & roasted veg.' }
+                ],
+                dinners: [
+                    { name: 'Gilden im Zims (Heumarkt 77)', detail: 'Historic Cologne Brauhaus serving vegetarian Käsespätzle, Reibekuchen potato pancakes & grilled chicken.' },
+                    { name: 'Well Being (Brabanter Str. 9)', detail: 'Beloved 100% plant-based Vietnamese noodle soups & curries ideal for January evenings.' }
+                ]
+            },
+            {
+                city: 'Lucerne & Bellinzona',
+                country: 'Switzerland',
+                bakeryHighlight: 'Confiserie Bachmann (Gipfeli butter croissants & macarons), Beck Macchi (Swiss Zopf & Birnbrot), & Pasticceria Marcior (Bellinzona cornetti & Panettone).',
+                lunches: [
+                    { name: 'Tibits (Luzern Bahnhof, 1st Floor)', detail: 'Pay-by-weight gourmet vegetarian buffet right inside Lucerne station.' },
+                    { name: 'Grotto San Michele / Piazza Nosetto (Bellinzona)', detail: 'Handmade Ticinese porcini risotto, gnocchi al pomodoro & polenta with local alpine cheese.' }
+                ],
+                dinners: [
+                    { name: 'Wirtshaus Taube / Zunfthausrestaurant Pfistern', detail: 'Classic Swiss Gruyère-Emmental cheese fondue & wild-mushroom rösti (naturally vegetarian) + free-range chicken.' },
+                    { name: 'Karls Kraut (St. Karliquai 7, Lucerne)', detail: 'Cozy Reuss-riverfront organic plant-based kitchen with seasonal winter bowls.' }
+                ]
+            },
+            {
+                city: 'London',
+                country: 'United Kingdom',
+                bakeryHighlight: 'Bread Ahead Bakery (Borough Market — famous custard & jam doughnuts, olive ciabatta), Gail’s Bakery (Paddington — cinnamon buns & sourdough), & Crosstown.',
+                lunches: [
+                    { name: 'Borough Market (London Bridge)', detail: 'Kappacasein toasted sourdough cheese sandwiches (veg), Horn OK Please dosa, or Gourmet Goat chicken/veg wraps.' }
+                ],
+                dinners: [
+                    { name: 'Dishoom (Kensington or Carnaby)', detail: 'Iconic Bombay café with vegetarian House Black Daal, Paneer Tikka & Chicken Ruby.' },
+                    { name: 'Bubala Soho (15 Poland St)', detail: 'Acclaimed 100% vegetarian Middle Eastern sharing feast—halloumi with black seed honey & burnt butter hummus.' }
+                ]
+            }
+        ];
+
+        // =====================================================================
+        // 4. LOCAL PHRASES & CURRENCY QUICK-REFERENCE DATA (WITH PHONETICS)
+        // =====================================================================
+        const phraseCurrencyData = [
+            {
+                region: 'Netherlands & Flanders (Ghent/Bruges)',
+                language: 'Dutch / Flemish',
+                currency: 'Euro (EUR €) • Contactless Tap Everywhere',
+                phrases: [
+                    { en: 'Good morning / Hello', local: 'Goedemorgen / Hallo', phonetic: 'KHOO-duh-mor-khun / HAH-loh' },
+                    { en: 'Please / Thank you very much', local: 'Alstublieft / Hartelijk dank', phonetic: 'AHL-stoo-bleeft / HAR-tuh-luk dahnk' },
+                    { en: 'Excuse me / Do you speak English?', local: 'Pardon / Spreekt u Engels?', phonetic: 'par-DON / spraykt oo ENG-uls' },
+                    { en: 'I am vegetarian (no meat or fish)', local: 'Ik ben vegetariër (geen vlees of vis)', phonetic: 'ik ben vay-khuh-TAH-ree-ur (khayn vlays off vis)' },
+                    { en: 'Only chicken, please (no pork or beef)', local: 'Alleen kip, alstublieft (geen varkens- of rundvlees)', phonetic: 'ah-LAYN kip, AHL-stoo-bleeft (khayn VAR-kuns off RUNT-vlays)' },
+                    { en: 'Two coffees / pastries, please', local: 'Twee koffie / gebakjes, alstublieft', phonetic: 'tvay KOF-fee / khuh-BAHK-yus, AHL-stoo-bleeft' },
+                    { en: 'The bill, please (Can I pay by card?)', local: 'De rekening, alstublieft (Kan ik pinnen?)', phonetic: 'duh RAY-kuh-ning (kahn ik PIN-nun)' },
+                    { en: 'Where is the train station / platform?', local: 'Waar is het treinstation / spoor?', phonetic: 'vahr is hut TRAYN-stah-shon / spor' },
+                    { en: 'Where is the restroom?', local: 'Waar is het toilet?', phonetic: 'vahr is hut twah-LET' },
+                    { en: 'Numbers 1, 2, 3, 4, 5 & "Delicious!"', local: 'Een, twee, drie, vier, vijf — "Heerlijk!"', phonetic: 'ayn, tvay, dree, veer, vayf — HAYR-luk' }
+                ]
+            },
+            {
+                region: 'Cologne & Lucerne',
+                language: 'German / Swiss German',
+                currency: 'EUR (€) in Germany • CHF (Fr.) in Switzerland',
+                phrases: [
+                    { en: 'Good morning / Hello', local: 'Guten Morgen / Guten Tag (Grüezi in CH)', phonetic: 'GOO-ten MOR-gen / GOO-ten tahk (GROO-et-see)' },
+                    { en: 'Please / Thank you very much', local: 'Bitte / Vielen Dank', phonetic: 'BIT-tuh / FEE-len dahnk' },
+                    { en: 'Excuse me / Do you speak English?', local: 'Entschuldigung / Sprechen Sie Englisch?', phonetic: 'ent-SHOOL-dee-goong / SHPREH-chen zee ENG-lish' },
+                    { en: 'I am vegetarian (no meat or fish)', local: 'Ich bin Vegetarier (ohne Fleisch und Fisch)', phonetic: 'ich bin veh-geh-TAH-ree-er (OH-nuh flysh oont fish)' },
+                    { en: 'Only chicken, please (no pork or beef)', local: 'Nur Hähnchen, bitte (Poulet in CH; kein Schwein/Rind)', phonetic: 'noor HAYN-chen BIT-tuh (poo-LAY; kyn shvyn/rint)' },
+                    { en: 'Two coffees / pastries, please', local: 'Zwei Kaffee / Gebäck, bitte', phonetic: 'tsvy KAF-fay / guh-BEK, BIT-tuh' },
+                    { en: 'The bill, please (Can I pay by card?)', local: 'Die Rechnung, bitte (Kann ich mit Karte zahlen?)', phonetic: 'dee RECH-noong BIT-tuh (kahn ich mit KAR-tuh TSAH-len)' },
+                    { en: 'Where is the train station / platform?', local: 'Wo ist der Bahnhof / das Gleis?', phonetic: 'voh ist der BAHN-hohf / dahs glyss' },
+                    { en: 'Where is the restroom?', local: 'Wo ist die Toilette?', phonetic: 'voh ist dee toy-LET-tuh' },
+                    { en: 'Numbers 1, 2, 3, 4, 5 & "Delicious!"', local: 'Eins, zwei, drei, vier, fünf — "Lecker!"', phonetic: 'yns, tsvy, dry, feer, foonf — LEK-ker' }
+                ]
+            },
+            {
+                region: 'Bellinzona (Ticino, Switzerland)',
+                language: 'Italian',
+                currency: 'Swiss Franc (CHF) • Cards Accepted Everywhere',
+                phrases: [
+                    { en: 'Good morning / Hello', local: 'Buongiorno / Salve', phonetic: 'bwon-JOR-noh / SAHL-veh' },
+                    { en: 'Please / Thank you very much', local: 'Per favore / Grazie mille', phonetic: 'per fah-VOH-reh / GRAHT-syeh MEEL-leh' },
+                    { en: 'Excuse me / Do you speak English?', local: 'Mi scusi / Parla inglese?', phonetic: 'mee SKOO-zee / PAR-lah een-GLEH-zeh' },
+                    { en: 'I am vegetarian (no meat or fish)', local: 'Sono vegetariano (senza carne né pesce)', phonetic: 'SOH-noh veh-jeh-tah-RYAH-noh (SEN-tsah KAR-neh nay PEH-sheh)' },
+                    { en: 'Only chicken, please (no pork or beef)', local: 'Solo pollo, per favore (niente maiale o manzo)', phonetic: 'SOH-loh POHL-loh (NYEN-teh mah-YAH-leh oh MAHN-tsoh)' },
+                    { en: 'Two coffees / pastries, please', local: 'Due caffè / cornetti, per favore', phonetic: 'DOO-eh kahf-FEH / kor-NET-tee, per fah-VOH-reh' },
+                    { en: 'The bill, please (Can I pay by card?)', local: 'Il conto, per favore (Posso pagare con carta?)', phonetic: 'eel KON-toh (POHS-soh pah-GAH-reh kon KAR-tah)' },
+                    { en: 'Where is the train station / platform?', local: 'Dov’è la stazione / il binario?', phonetic: 'doh-VEH lah staht-SYOH-neh / eel bee-NAH-ryoh' },
+                    { en: 'Where is the restroom?', local: 'Dov’è il bagno?', phonetic: 'doh-VEH eel BAH-nyoh' },
+                    { en: 'Numbers 1, 2, 3, 4, 5 & "Delicious!"', local: 'Uno, due, tre, quattro, cinque — "Buonissimo!"', phonetic: 'OO-noh, DOO-eh, treh, KWAHT-troh, CHEEN-kweh — bwoh-NEES-see-moh' }
+                ]
+            },
+            {
+                region: 'London (United Kingdom)',
+                language: 'British English',
+                currency: 'Pound Sterling (GBP £) • Tap Card/Phone on Tube',
+                phrases: [
+                    { en: 'Good morning / Hello', local: 'Morning! / Cheers / Lovely to meet you', phonetic: 'MOR-ning / cheerz / LUV-lee tuh meet yoo' },
+                    { en: 'Please / Thank you very much', local: 'Please / Cheers / Ta very much', phonetic: 'pleez / cheerz / tah VEH-ree much' },
+                    { en: 'Excuse me / Pardon me', local: 'Excuse me / Sorry to bother you', phonetic: 'ek-SKYOOZ mee / SOR-ree tuh BOTH-uh yoo' },
+                    { en: 'Vegetarian (no meat or fish)', local: 'Vegetarian — strictly no meat or fish', phonetic: 'veh-juh-TAIR-ee-un (no meat or fish)' },
+                    { en: 'Only chicken / poultry', local: 'Chicken or vegetarian only (no red meat/pork)', phonetic: 'CHIK-in or veh-juh-TAIR-ee-un OHN-lee' },
+                    { en: 'Two coffees / pastries to go', local: 'Two flat whites & pastries to takeaway, please', phonetic: 'too flat wyts & PAY-streez tuh TAYK-uh-way' },
+                    { en: 'The check / bill, please', local: 'Could we grab the bill, please? (Contactless?)', phonetic: 'kood wee grab thuh bil, pleez' },
+                    { en: 'Where is the subway / platform?', local: 'Where’s the Tube / which platform for Paddington?', phonetic: 'wairz thuh tyoob / wich PLAT-form' },
+                    { en: 'Where is the restroom / elevator?', local: 'Where are the toilets (loos) / where’s the lift?', phonetic: 'wair ahr thuh TOY-lits / wairz thuh lift' },
+                    { en: 'British Slang & "Delicious!"', local: 'Quid (£1), Tube, Queue — "Brilliant / Lovely!"', phonetic: 'kwid, tyoob, kyoo — BRIL-yunt / LUV-lee' }
+                ]
+            },
+            {
+                region: 'Barcelona / Spain (Riley’s MIT IAP Leg)',
+                language: 'Spanish / Catalan',
+                currency: 'Euro (EUR €) • Tap Card / T-Casual Metro',
+                phrases: [
+                    { en: 'Good morning / Hello', local: 'Buenos días / Hola (Bon dia in Catalan)', phonetic: 'BWEH-nos DEE-ahs / OH-lah (bon DEE-ah)' },
+                    { en: 'Please / Thank you very much', local: 'Por favor / Muchas gracias (Gràcies)', phonetic: 'por fah-VOR / MOO-chahs GRAH-syahs (GRAH-syus)' },
+                    { en: 'Excuse me / Do you speak English?', local: 'Perdón / ¿Habla inglés?', phonetic: 'per-DON / AH-blah een-GLES' },
+                    { en: 'I am vegetarian (no meat or fish)', local: 'Soy vegetariana (sin carne ni pescado)', phonetic: 'soy veh-heh-tah-RYAH-nah (seen KAR-neh nee pes-KAH-doh)' },
+                    { en: 'Only chicken, please (no pork or beef)', local: 'Solo pollo, por favor (sin jamón, cerdo ni ternera)', phonetic: 'SOH-loh POH-yoh (seen hah-MON, SER-doh nee ter-NEH-rah)' },
+                    { en: 'Two coffees / pastries, please', local: 'Dos cafés / pasteles, por favor', phonetic: 'dos kah-FES / pahs-TEH-les, por fah-VOR' },
+                    { en: 'The bill, please (Can I pay by card?)', local: 'La cuenta, por favor (¿Puedo pagar con tarjeta?)', phonetic: 'lah KWEN-tah (PWEH-doh pah-GAR kon tar-HEH-tah)' },
+                    { en: 'Where is the train station / platform?', local: '¿Dónde está la estación / el andén?', phonetic: 'DON-deh es-TAH lah es-tah-SYON / el ahn-DEN' },
+                    { en: 'Where is the restroom?', local: '¿Dónde está el baño?', phonetic: 'DON-deh es-TAH el BAH-nyoh' },
+                    { en: 'Numbers 1, 2, 3, 4, 5 & "Delicious!"', local: 'Uno, dos, tres, cuatro, cinco — "¡Delicioso / Qué rico!"', phonetic: 'OO-noh, dos, tres, KWAH-troh, SEEN-koh — deh-lee-SYOH-soh / keh REE-koh' }
+                ]
+            }
+        ];
+
+        // =====================================================================
+        // 5. INTERACTIVE PACKING & PRE-TRIP CHECKLIST DATA
+        // =====================================================================
+        const packingCategories = [
+            {
+                category: 'Carry-On Packs (Icelandair 20 × 40 × 55 cm / 10 kg Limit)',
+                items: [
+                    'Osprey Farpoint 40L travel pack (primary overhead cabin bag — weigh under 10 kg)',
+                    '15L collapsible daypack (personal item for daily castles, museums & bakery runs)',
+                    'Compression packing cubes (essential for fitting winter sweaters in carry-on)'
+                ]
+            },
+            {
+                category: 'European Winter Rain & Alpine Layering System (0°C to 8°C)',
+                items: [
+                    'Waterproof / windproof breathable shell jacket (crucial for Ghent, Bruges & London)',
+                    'Packable down or synthetic mid-layer puffer jacket',
+                    '3–4 merino wool sweaters / thermal base layers',
+                    '2 pairs weather-resistant trousers + thermal base leggings for Alpine Bellinzona',
+                    'Broken-in waterproof walking boots/shoes + 5 pairs merino wool socks',
+                    'Warm knit beanie, touchscreen gloves & wool scarf'
+                ]
+            },
+            {
+                category: 'Multi-Country Power Adapters & Apps (EU / Switzerland / UK)',
+                items: [
+                    'Type C / E / F Europlug adapters (Netherlands, Belgium, Germany & 2-pin Swiss)',
+                    'Type J 3-pin adapter (Switzerland — Lucerne & Bellinzona)',
+                    'Type G 3-blade UK adapter (London — Jan 7–9)',
+                    'USB-C power bank (10,000 mAh) + charging cables in daypack',
+                    'NS International, SNCB, DB Navigator, SBB Mobile, ALL Accor, Icelandair & BA apps loaded'
+                ]
+            },
+            {
+                category: 'Documents & Gate-Ready Printouts',
+                items: [
+                    'Passports (valid 6+ months) + printed copy of your NS ticket (for Jan 1 Dutch gates)',
+                    'Printed backup copy of this Master Dossier & pre-booked timed museum tickets'
+                ]
+            }
+        ];
+
+        // =====================================================================
+        // RENDER & INTERACTIVITY LOGIC
+        // =====================================================================
+        let currentLedgerFilter = 'all';
+        let currentRegionFilter = 'all';
+        let allDaysExpanded = true;
+        let allLedgerExpanded = true;
+        let checkedItems = JSON.parse(localStorage.getItem('europeWinterChecklist2026_v3') || '{}');
+
+        function showCopyToast(label) {
+            const toast = document.getElementById('copyToast');
+            const text = document.getElementById('copyToastText');
+            text.textContent = `Copied "${label}" to clipboard`;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2400);
+        }
+
+        function copyText(value, displayLabel) {
+            const tempInput = document.createElement('input');
+            tempInput.value = value;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showCopyToast(displayLabel || value);
+        }
+
+        function renderDayJumpPills() {
+            const container = document.getElementById('dayJumpPills');
+            container.innerHTML = itineraryDays.map(d => `
+                <button onclick="jumpToDay('${d.dayId}')" class="px-2 py-1 rounded text-[11px] font-semibold bg-ivory text-navy border border-gold/40 hover:bg-burgundy hover:text-ivory transition cursor-pointer whitespace-nowrap">
+                    ${d.shortLabel}
+                </button>
+            `).join('');
+        }
+
+        function jumpToDay(dayId) {
+            if (currentRegionFilter !== 'all') {
+                currentRegionFilter = 'all';
+                document.querySelectorAll('.region-tab-btn').forEach(b => {
+                    const active = b.getAttribute('data-region') === 'all';
+                    b.className = active
+                        ? 'region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-burgundy text-ivory transition cursor-pointer whitespace-nowrap'
+                        : 'region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap';
+                });
+                renderItinerary();
+            }
+            const target = document.getElementById(dayId);
+            if (target) {
+                const body = target.querySelector('.day-body');
+                if (body && body.classList.contains('hidden')) {
+                    body.classList.remove('hidden');
+                }
+                const yOffset = -68;
+                const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+                window.scrollTo({ top: y, behavior: 'smooth' });
+            }
+        }
+
+        // Photos come from each place's Wikipedia article, looked up when the page is viewed
+        const STOP_NOTES = {"day-dec-29": ["Get to the airport, check in and clear security. Your only jobs are to eat, fill a water bottle and relax.", "Board for Iceland. It is a short night, so put on an eye mask and sleep as soon as you can."], "day-dec-30": ["Stretch your legs in Iceland, then fly on to Amsterdam. Have passports handy for the border check.", "Take the quick train into the city and drop your bags, so you can explore hands-free.", "Your first look at the old city: a busy main street, a grand palace and then a secret, silent courtyard. Keep voices low there.", "A canal stroll past flower stalls, merchants’ mansions and little independent shops. Browse, snack and cross as many bridges as you like.", "A gentler neighborhood of narrow lanes and houseboats. Pause outside Anne Frank’s hiding place and listen for the Westerkerk bells.", "Sit down to a table full of small Indonesian dishes, then walk off dinner among glowing art installations."], "day-dec-31": ["The big museum morning. Head to Rembrandt’s Night Watch first, then wander back through the Dutch masters.", "Choose your mood: Van Gogh’s color or Moco’s modern pop. One museum is plenty.", "A fresh-air break after the galleries. Stroll the park, warm up with a drink and drift through the antique lanes.", "Follow the Amstel as daylight fades and watch the white drawbridge light up. Bring your camera.", "Eat early and close to your hotel, since public transport stops. The rest of the night is for walking and fireworks."], "day-jan-01": ["A quiet New Year’s morning walk while the city sleeps in. Grab lunch for the train on your way back.", "Settle in for Belgium. You have two changes, so keep your bags close and look up in Antwerp’s station.", "Ride the tram into the medieval center and unpack. You are staying right by the cathedral.", "Stand on St. Michael’s Bridge and see Ghent’s three towers line up. This is the postcard view.", "Amble along the old harbor as the guild houses glow, then tuck into a warm dinner."], "day-jan-02": ["Explore a real moated castle: climb the walls, peer at the armory and take in the rooftops.", "Wander market squares, meet a giant medieval cannon and finish in an alley covered in ever-changing street art.", "See one of Europe’s most celebrated paintings. Take your time over the tiny details, from jewels to flowers.", "Go up the bell tower for the best view in town, with the dragon and bells along the way.", "Get pleasantly lost in crooked lanes and look for your dinner spot as the windows light up."], "day-jan-03": ["An easy hop to Bruges. Just catch the next direct train, with no seat to reserve.", "Start softly by the lake, then walk through a walled garden courtyard of white houses where women once lived in religious community.", "Art and history side by side: a medieval hospital and a Michelangelo sculpture a few steps away.", "Follow the canals to Bruges’ best-loved view, take your photos, then sit down to lunch.", "Visit a jewel-like chapel and admire the carved front of the city hall.", "Climb the belfry’s narrow spiral stairs, or enjoy the colorful gables from the square if your legs say no.", "One last twilight wander on quiet water before the train back to pack."], "day-jan-04": ["Morning train to Germany with one change in Brussels. Coffee, window seat and you arrive by lunch.", "Drop your bags and step inside the cathedral. Look for the golden shrine and the pixel-like modern window.", "Pick one: a steep tower climb for views, or Picasso and pop art somewhere warm.", "Cross the bridge of padlocks and turn around at the far side for the classic skyline.", "Stroll past pastel houses and old churches, ending in a brewhouse for hearty food."], "day-jan-05": ["Sit back for castles, vineyards and river bends. Be in your seat with your camera soon after Koblenz.", "A very short walk to your hotel. Collect your visitor card before heading out.", "Cross two covered wooden bridges and peek into a pink-and-white church along the river.", "Walk the old town walls for lake and mountain views, then come down among painted buildings.", "Visit the sleeping stone lion, a moving memorial, and return along the lakefront to fondue."], "day-jan-06": ["Ride under the Alps. Watch the lakes before the long tunnel and the change of scenery after it.", "Take the lift up into the biggest of the castles and roam the walls between its towers.", "Slow down for a long Italian-style lunch. Order the risotto.", "An uphill walk to more castles and wider views. Wear shoes with grip and turn back if paths are icy.", "Come down for piazzas, arcades and a church facade, then pick up a pastry for the ride.", "Head back to Lucerne. The change is very quick, so stand by the door before arriving."], "day-jan-07": ["Say goodbye to Lucerne with a lakeside walk and a look at its twin-spired church.", "Two easy trains deliver you to Zurich Airport. Follow the signs to departures.", "A short flight to London. Set your watch back one hour.", "Ride into the city and drop your bags. Your hotel is beside the station.", "Surface from the Tube right under Big Ben, then circle the square and the Abbey.", "Walk the avenue of government to Trafalgar Square and finish amid Covent Garden’s lights and performers."], "day-jan-08": ["Arrive early to see the Crown Jewels, then let a Yeoman Warder tell you the gory stories.", "Cross the famous bridge and follow the river path, with big views all the way.", "Graze your way through the stalls. Share small things so you can try more.", "Walk the footbridge toward the great dome, then climb as high as your legs allow.", "Meet the Rosetta Stone and friends. Pick three or four highlights and enjoy them.", "Toast the trip with a last dinner in the West End."], "day-jan-09": ["A calm last stroll among painted canal boats before checkout.", "Head to Heathrow. You leave from different terminals, so say your goodbyes before the split.", "Fly home by way of Iceland with a bag full of memories, while Riley carries on to Spain."]};
+        const STOP_PHOTOS = {"day-dec-29": ["Logan International Airport", "Keflavík International Airport"], "day-dec-30": ["Schiphol Airport railway station", "Amsterdam Centraal station", "Royal Palace of Amsterdam", "Bloemenmarkt", "Westerkerk", "Rijsttafel"], "day-dec-31": ["Rijksmuseum", "Museumplein", "Vondelpark", "Magere Brug", "Oosterdok|Amsterdam Centraal station"], "day-jan-01": ["Waag (Amsterdam)", "Antwerpen-Centraal railway station", "Saint Bavo Cathedral|St Bavo's Cathedral, Ghent", "Saint Nicholas' Church, Ghent", "Graslei"], "day-jan-02": ["Gravensteen", "Vrijdagmarkt|Dulle Griet", "Ghent Altarpiece", "Belfry of Ghent", "Patershol|Geeraard de Duivelsteen"], "day-jan-03": ["Brugge railway station", "Minnewater|Princely Beguinage Ten Wijngaerde", "Old St. John's Hospital|Church of Our Lady, Bruges", "Rozenhoedkaai|Gruuthusemuseum", "Basilica of the Holy Blood", "Belfry of Bruges", "Spiegelrei|Jan van Eyckplein|Bruges"], "day-jan-04": ["Köln Hauptbahnhof", "Cologne Cathedral", "Museum Ludwig", "Hohenzollern Bridge", "Great St. Martin Church"], "day-jan-05": ["Rhine Gorge", "Lucerne railway station", "Kapellbrücke", "Musegg Wall|Lucerne", "Lion Monument"], "day-jan-06": ["Gotthard Base Tunnel", "Castelgrande", "Risotto", "Montebello Castle (Bellinzona)|Castles of Bellinzona", "Collegiate Church of Sts. Peter and Stephen|Bellinzona", "Arth-Goldau railway station"], "day-jan-07": ["Church of St. Leodegar (Lucerne)|Lake Lucerne", "Zurich Airport", "Heathrow Airport", "London Paddington station", "Palace of Westminster", "Trafalgar Square"], "day-jan-08": ["Tower of London", "Tower Bridge", "Borough Market", "St Paul's Cathedral", "British Museum", "Russell Square"], "day-jan-09": ["Little Venice, London", "Heathrow Express", "Boston Logan International Airport|Logan International Airport"]};
+        const DAY_PHOTOS = {"day-dec-29": "Boston", "day-dec-30": "Begijnhof, Amsterdam", "day-dec-31": "Rijksmuseum", "day-jan-01": "Graslei", "day-jan-02": "Gravensteen", "day-jan-03": "Bruges", "day-jan-04": "Cologne Cathedral", "day-jan-05": "Kapellbrücke", "day-jan-06": "Castelgrande", "day-jan-07": "Palace of Westminster", "day-jan-08": "Tower of London", "day-jan-09": "Little Venice, London"};
+        const photoCache = {};
+        const sleep = ms => new Promise(done => setTimeout(done, ms));
+        // Look up all places in a few batched requests (one request per place gets throttled)
+        async function fetchBatch(titles, size) {
+            const url = 'https://en.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&origin=*&redirects=1' +
+                '&prop=pageimages&piprop=thumbnail&pilimit=50&pithumbsize=' + size + '&titles=' + encodeURIComponent(titles.join('|'));
+            for (let attempt = 0; attempt < 4; attempt++) {
+                try {
+                    const r = await fetch(url);
+                    const q = r.ok && (await r.json()).query;
+                    if (q) {
+                        const moved = Object.fromEntries([...(q.normalized || []), ...(q.redirects || [])].map(m => [m.from, m.to]));
+                        const pages = Object.fromEntries(q.pages.map(pg => [pg.title, pg]));
+                        return Object.fromEntries(titles.map(t => {
+                            let name = t;
+                            for (let n = 0; n < 4 && moved[name]; n++) name = moved[name];
+                            return [t, pages[name]];
+                        }));
+                    }
+                } catch (e) { /* retry below */ }
+                await sleep(1500 * (attempt + 1));
+            }
+            return {};
+        }
+        async function lookupPhotos(titles, size) {
+            const missing = titles.filter(t => !photoCache[size + t]);
+            for (let n = 0; n < missing.length; n += 40) {
+                const found = await fetchBatch(missing.slice(n, n + 40), size);
+                for (const [t, page] of Object.entries(found)) photoCache[size + t] = page;
+            }
+        }
+        // Download a few images at a time, retrying any that fail
+        const queue = [];
+        let active = 0;
+        function pump() {
+            while (active < 3 && queue.length) {
+                active++;
+                queue.shift()().finally(() => { active--; pump(); });
+            }
+        }
+        function loadImage(img, src) {
+            return new Promise(resolve => {
+                let tries = 0;
+                img.onload = () => resolve(true);
+                img.onerror = () => {
+                    if (++tries > 3) return resolve(false);
+                    setTimeout(() => { img.src = src; }, 2000 * tries);
+                };
+                img.src = src;
+            });
+        }
+        function showPhoto(fig, page) {
+            const img = new Image();
+            img.alt = page.title;
+            img.className = 'hero' in fig.dataset ? 'day-photo' : '';
+            const link = document.createElement('a');
+            link.href = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(page.title.replace(/ /g, '_'));
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = page.title + ' · Wikipedia';
+            const cap = document.createElement('figcaption');
+            cap.append(link);
+            fig.replaceChildren(img, cap);
+            queue.push(async () => {
+                if (!await loadImage(img, page.thumbnail.source)) img.replaceWith('Photo did not load. Reload the page to retry.');
+            });
+            pump();
+        }
+        async function loadPhotos(root) {
+            const figs = [...root.querySelectorAll('figure[data-wiki]')];
+            for (const [hero, size] of [[true, 960], [false, 500]]) {
+                const group = figs.filter(f => ('hero' in f.dataset) === hero);
+                await lookupPhotos([...new Set(group.flatMap(f => f.dataset.wiki.split('|')))], size);
+                for (const fig of group) {
+                    const page = fig.dataset.wiki.split('|').map(t => photoCache[size + t]).find(pg => pg?.thumbnail);
+                    if (page) showPhoto(fig, page);
+                    else fig.textContent = 'Photo not found. Reload the page to retry.';
+                }
+            }
+        }
+
+        function renderItinerary() {
+            const container = document.getElementById('itineraryDaysContainer');
+            const filtered = currentRegionFilter === 'all'
+                ? itineraryDays
+                : itineraryDays.filter(d => d.region === currentRegionFilter);
+
+            container.innerHTML = filtered.map((day, idx) => `
+                <article id="${day.dayId}" class="day-card bg-parchment rounded-2xl border border-gold/50 shadow-sm overflow-hidden print-break">
+                    <button onclick="toggleBlock('day-body-${idx}')" class="w-full text-left bg-navy text-ivory px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 hover:bg-navy/95 transition cursor-pointer">
+                        <div>
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold">
+                                <span>${day.dayNum}</span>
+                                <span>•</span>
+                                <span>${day.date}</span>
+                                <span class="px-2 py-0.5 rounded bg-burgundy text-ivory text-[10px] tracking-wider">${day.locationBadge}</span>
+                            </div>
+                            <h3 class="text-lg sm:text-xl font-bold text-ivory mt-1.5 leading-snug">${day.title}</h3>
+                        </div>
+                        <span class="text-xs font-semibold text-gold shrink-0 no-print">Expand / Collapse ▾</span>
+                    </button>
+
+                    <div id="day-body-${idx}" class="day-body p-5 sm:p-6 space-y-5 ${allDaysExpanded ? '' : 'hidden'}">
+                        <figure class="mb-1" data-wiki="${DAY_PHOTOS[day.dayId]}" data-hero></figure>
+
+                        <p class="text-sm text-slateink leading-relaxed border-b border-gold/30 pb-4">
+                            ${day.summary}
+                        </p>
+                        <p class="text-sm text-navy rounded-xl bg-gold/15 p-3.5"><strong>Local tip:</strong> ${day.tip}</p>
+
+                        <!-- Hourly Stops -->
+                        <div class="space-y-3">
+                            ${day.timeline.map((stop, i) => `
+                                <div class="timeline-item flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-5 p-4 rounded-xl bg-ivory border border-gold/30">
+                                    <div class="sm:w-36 shrink-0 flex sm:flex-col items-center sm:items-start justify-between gap-1.5">
+                                        <span class="font-mono text-sm font-bold text-burgundy tracking-tight">${stop.time}</span>
+                                        <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-navy/8 text-navy border border-navy/15">${stop.badge}</span>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <h4 class="font-semibold text-navy text-base leading-snug">${stop.title}</h4>
+                                        <p class="text-sm text-navy mt-1.5 leading-relaxed">${STOP_NOTES[day.dayId][i]}</p>
+                                        <p class="text-xs text-slateink mt-2 leading-relaxed"><strong>The details:</strong> ${stop.detail}</p>
+                                        <figure class="stop-photo" data-wiki="${STOP_PHOTOS[day.dayId][i]}"></figure>
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <!-- Culinary Callouts: Separate Breads/Pastries, Lunch, and Dinner -->
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+                            <div class="p-3.5 rounded-xl bg-amber-50/90 border border-gold/50 text-xs text-ink leading-relaxed">
+                                <div class="font-bold text-amber-950 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                                    <span>🥐</span> Breads &amp; Pastries
+                                </div>
+                                <p class="text-slateink">${day.culinary.bakery}</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-emerald-950/5 border border-emerald-800/30 text-xs text-ink leading-relaxed">
+                                <div class="font-bold text-emerald-950 uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                                    <span>🥗</span> Lunch (Veg &amp; Chicken)
+                                </div>
+                                <p class="text-slateink">${day.culinary.lunch}</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-burgundy/5 border border-burgundy/30 text-xs text-ink leading-relaxed">
+                                <div class="font-bold text-burgundy uppercase tracking-wider mb-1 flex items-center gap-1.5">
+                                    <span>🍽️</span> Dinner (Veg &amp; Chicken)
+                                </div>
+                                <p class="text-slateink">${day.culinary.dinner}</p>
+                            </div>
+                        </div>
+
+                        <!-- Add / Swap Ideas Callout -->
+                        ${day.addOrSwap && day.addOrSwap.length ? `
+                        <div class="p-4 rounded-xl bg-navy/[0.04] border border-gold/60 text-xs text-ink leading-relaxed">
+                            <div class="font-bold text-navy uppercase tracking-wider mb-2 flex items-center gap-1.5">
+                                <span>🧭</span> Add / Swap Ideas (Flexible Options)
+                            </div>
+                            <ul class="space-y-1.5">
+                                ${day.addOrSwap.map(opt => `
+                                    <li class="flex items-start gap-2 text-slateink">
+                                        <span class="text-gold font-bold mt-0.5 shrink-0">✦</span>
+                                        <span><strong class="text-navy">${opt.title}:</strong> ${opt.detail}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                        ` : ''}
+                    </div>
+                </article>
+            `).join('');
+            loadPhotos(container);
+        }
+
+        function renderLedger() {
+            const container = document.getElementById('ledgerContainer');
+            const filtered = currentLedgerFilter === 'all'
+                ? ledgerItems
+                : ledgerItems.filter(item => item.category === currentLedgerFilter);
+
+            container.innerHTML = filtered.map((item, idx) => {
+                const typeLabel = item.category === 'flight' ? 'FLIGHT' : item.category === 'rail' ? 'RAIL' : 'HOTEL';
+                const typeBadgeColor = item.category === 'flight'
+                    ? 'bg-burgundy text-ivory'
+                    : item.category === 'rail'
+                        ? 'bg-navy text-ivory'
+                        : 'bg-gold/30 text-navy border border-gold';
+
+                return `
+                    <div class="bg-parchment/90 rounded-2xl border border-gold/50 shadow-sm overflow-hidden print-break">
+                        <!-- Card Header -->
+                        <div class="p-4 sm:px-5 sm:py-4 flex flex-col md:flex-row md:items-center justify-between gap-2.5 bg-ivory/70 border-b border-gold/30">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2 py-0.5 rounded text-[10px] font-extrabold tracking-widest ${typeBadgeColor}">${typeLabel}</span>
+                                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-900 border border-emerald-300">CONFIRMED</span>
+                                <span class="text-xs font-bold text-burgundy">${item.dateLabel}</span>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-xs font-semibold text-slateink">${item.cost}</span>
+                                <button onclick="toggleBlock('ledger-body-${idx}')" class="no-print px-2 py-1 rounded text-xs font-bold text-navy hover:bg-gold/20 transition cursor-pointer">
+                                    ▾
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Collapsible Card Body -->
+                        <div id="ledger-body-${idx}" class="ledger-body p-4 sm:px-5 sm:py-4 space-y-3 ${allLedgerExpanded ? '' : 'hidden'}">
+                            <div>
+                                <h3 class="text-base sm:text-lg font-bold text-navy">${item.title}</h3>
+                                <p class="text-xs font-semibold text-slateink mt-0.5">${item.provider}</p>
+                            </div>
+
+                            <!-- Quick Copy Badges for E-Tickets, Seats, Addresses, Phones -->
+                            <div class="flex flex-wrap gap-1.5">
+                                ${item.copyBadges.map(badge => `
+                                    <button onclick="copyText('${badge.value.replace(/'/g, "\\'")}', '${badge.label.replace(/'/g, "\\'")}')" title="Click to copy" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-[11px] font-medium bg-ivory text-navy border border-gold/50 hover:border-burgundy hover:bg-gold/15 transition cursor-pointer">
+                                        <span>${badge.label}</span>
+                                        <svg class="w-3 h-3 text-burgundy shrink-0 no-print" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                                    </button>
+                                `).join('')}
+                            </div>
+
+                            <ul class="space-y-1.5">
+                                ${item.segments.map(seg => `
+                                    <li class="text-xs sm:text-sm text-ink flex items-start gap-2">
+                                        <span class="text-burgundy font-bold mt-0.5">•</span>
+                                        <span>${seg}</span>
+                                    </li>
+                                `).join('')}
+                            </ul>
+
+                            <div class="pt-2.5 border-t border-gold/25 text-xs text-slateink leading-relaxed">
+                                <strong class="text-navy">Field Note:</strong> ${item.notes}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderDiningDirectory() {
+            const container = document.getElementById('diningGuideContainer');
+            container.innerHTML = diningDirectory.map(group => `
+                <div class="bg-parchment rounded-2xl p-5 border border-gold/50 shadow-sm flex flex-col justify-between print-break space-y-3">
+                    <div>
+                        <div class="flex items-center justify-between border-b border-gold/30 pb-2.5 mb-3">
+                            <h4 class="text-lg font-bold text-navy">${group.city}</h4>
+                            <span class="text-xs font-bold uppercase tracking-wider text-burgundy">${group.country}</span>
+                        </div>
+
+                        <!-- 1. Breads & Pastries -->
+                        <div class="p-3 rounded-xl bg-amber-50/90 border border-gold/50 mb-3">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-amber-950">🥐 Breads &amp; Pastries</div>
+                            <p class="text-xs text-slateink mt-1 leading-relaxed">${group.bakeryHighlight}</p>
+                        </div>
+
+                        <!-- 2. Lunch -->
+                        <div class="space-y-2 mb-3">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-950 px-1">🥗 Lunch Recommendations</div>
+                            ${group.lunches.map(m => `
+                                <div class="p-3 rounded-xl bg-emerald-950/5 border border-emerald-800/30">
+                                    <div class="font-bold text-xs sm:text-sm text-navy">${m.name}</div>
+                                    <p class="text-xs text-slateink mt-1 leading-relaxed">${m.detail}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+
+                        <!-- 3. Dinner -->
+                        <div class="space-y-2">
+                            <div class="text-[11px] font-bold uppercase tracking-wider text-burgundy px-1">🍽️ Dinner Recommendations</div>
+                            ${group.dinners.map(m => `
+                                <div class="p-3 rounded-xl bg-burgundy/5 border border-burgundy/25">
+                                    <div class="font-bold text-xs sm:text-sm text-navy">${m.name}</div>
+                                    <p class="text-xs text-slateink mt-1 leading-relaxed">${m.detail}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderPhraseCurrency() {
+            const container = document.getElementById('phraseCurrencyContainer');
+            container.innerHTML = phraseCurrencyData.map(card => `
+                <div class="p-4 rounded-xl bg-ivory border border-gold/40 space-y-2.5">
+                    <div>
+                        <div class="text-xs font-bold uppercase tracking-wider text-burgundy">${card.language}</div>
+                        <h4 class="text-sm font-bold text-navy mt-0.5">${card.region}</h4>
+                        <div class="text-[11px] font-semibold text-emerald-900 mt-1">${card.currency}</div>
+                    </div>
+                    <ul class="space-y-2 pt-2 border-t border-gold/25 text-xs">
+                        ${card.phrases.map(p => `
+                            <li class="pb-1.5 border-b border-gold/15 last:border-b-0 last:pb-0">
+                                <span class="text-slateink block text-[11px]">${p.en}:</span>
+                                <span class="font-semibold text-navy block">${p.local}</span>
+                                <span class="text-[10.5px] italic text-burgundy/90 block">(${p.phonetic})</span>
+                            </li>
+                        `).join('')}
+                    </ul>
+                </div>
+            `).join('');
+        }
+
+        function renderPackingChecklist() {
+            const container = document.getElementById('packingChecklistContainer');
+            let totalCount = 0;
+            let checkedCount = 0;
+
+            container.innerHTML = packingCategories.map((cat, cIdx) => `
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-burgundy mb-2">${cat.category}</h4>
+                    <div class="space-y-1.5">
+                        ${cat.items.map((itemText, iIdx) => {
+                            const key = `pack_${cIdx}_${iIdx}`;
+                            totalCount++;
+                            const isChecked = !!checkedItems[key];
+                            if (isChecked) checkedCount++;
+                            return `
+                                <label class="flex items-start gap-2.5 p-2 rounded-lg bg-ivory border border-gold/30 hover:border-gold cursor-pointer transition">
+                                    <input type="checkbox" data-key="${key}" ${isChecked ? 'checked' : ''} class="pack-checkbox mt-0.5 rounded text-burgundy focus:ring-burgundy cursor-pointer">
+                                    <span class="text-xs ${isChecked ? 'line-through text-slateink/60' : 'text-ink'}">${itemText}</span>
+                                </label>
+                            `;
+                        }).join('')}
+                    </div>
+                </div>
+            `).join('');
+
+            document.getElementById('checklistProgress').textContent = `${checkedCount} / ${totalCount}`;
+
+            document.querySelectorAll('.pack-checkbox').forEach(cb => {
+                cb.addEventListener('change', (e) => {
+                    const k = e.target.getAttribute('data-key');
+                    checkedItems[k] = e.target.checked;
+                    localStorage.setItem('europeWinterChecklist2026_v3', JSON.stringify(checkedItems));
+                    renderPackingChecklist();
+                });
+            });
+        }
+
+        function toggleBlock(id) {
+            const el = document.getElementById(id);
+            if (el) el.classList.toggle('hidden');
+        }
+
+        // Event Listeners
+        document.querySelectorAll('.ledger-filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentLedgerFilter = btn.getAttribute('data-ledger');
+                document.querySelectorAll('.ledger-filter-btn').forEach(b => {
+                    const active = b.getAttribute('data-ledger') === currentLedgerFilter;
+                    b.className = active
+                        ? 'ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-navy text-ivory cursor-pointer transition'
+                        : 'ledger-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-parchment text-navy border border-gold/40 hover:bg-gold/20 cursor-pointer transition';
+                });
+                renderLedger();
+            });
+        });
+
+        document.querySelectorAll('.region-tab-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                currentRegionFilter = btn.getAttribute('data-region');
+                document.querySelectorAll('.region-tab-btn').forEach(b => {
+                    const active = b.getAttribute('data-region') === currentRegionFilter;
+                    b.className = active
+                        ? 'region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-burgundy text-ivory transition cursor-pointer whitespace-nowrap'
+                        : 'region-tab-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-ivory text-navy border border-gold/40 hover:bg-gold/20 transition cursor-pointer whitespace-nowrap';
+                });
+                renderItinerary();
+            });
+        });
+
+        document.getElementById('toggleAllDaysBtn').addEventListener('click', (e) => {
+            allDaysExpanded = !allDaysExpanded;
+            e.target.textContent = allDaysExpanded ? 'Collapse All Days' : 'Expand All Days';
+            renderItinerary();
+        });
+
+        document.getElementById('toggleAllLedgerBtn').addEventListener('click', (e) => {
+            allLedgerExpanded = !allLedgerExpanded;
+            e.target.textContent = allLedgerExpanded ? 'Collapse All Cards' : 'Expand All Cards';
+            renderLedger();
+        });
+
+        document.getElementById('resetChecklistBtn').addEventListener('click', () => {
+            checkedItems = {};
+            localStorage.removeItem('europeWinterChecklist2026_v3');
+            renderPackingChecklist();
+        });
+
+        // Initial Render
+        renderDayJumpPills();
+        renderItinerary();
+        renderLedger();
+        renderDiningDirectory();
+        renderPhraseCurrency();
+        renderPackingChecklist();
+    </script>
+    <nav class="tabbar" aria-label="Sections">
+        <a href="#overview-bookings"><span>🗺️</span>Route</a>
+        <a href="#day-by-day-guide"><span>📅</span>Days</a>
+        <a href="#transit-hotels"><span>🎫</span>Bookings</a>
+        <a href="#practical-dining"><span>🥐</span>Guide</a>
+    </nav>
+</body>
+</html>
